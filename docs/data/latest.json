@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T17:25:15.229Z",
-  "comparedTo": "2026-12-18",
-  "baselineAgeHours": 23,
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T17:34:10.808Z",
+  "comparedTo": "2026-12-19",
+  "baselineAgeHours": 24,
   "minBaselineHours": 6,
   "youtube": {
     "games": [
       {
-        "name": "Roblox Stories",
+        "name": "TRAPPED",
         "known": false,
         "videos": 2,
-        "views": 1952925,
-        "likes": 42054,
+        "views": 2026154,
+        "likes": 36785,
         "channels": 2,
         "top": {
-          "title": "Roblox Horror Stories Do Not scare Me (they terrify me)",
-          "id": "J_byBTe-u9k",
-          "views": 1190905,
-          "channel": "Kubz Scouts",
-          "thumb": "https://i.ytimg.com/vi/J_byBTe-u9k/mqdefault.jpg"
+          "title": "I Got Trapped on a Ghost Island",
+          "id": "7d861qafACU",
+          "views": 1620989,
+          "channel": "Live Insaan",
+          "thumb": "https://i.ytimg.com/vi/7d861qafACU/mqdefault.jpg"
         },
-        "newest": "2026-12-13T15:00:11Z",
+        "newest": "2026-12-17T14:00:32Z",
         "deltaViews": null,
         "deltaVideos": null,
         "pct": null,
@@ -28,380 +28,317 @@
         "score": 50
       },
       {
-        "name": "The Christmas Incident",
+        "name": "ROBLOX",
+        "known": false,
+        "videos": 11,
+        "views": 4809043,
+        "likes": 62277,
+        "channels": 10,
+        "top": {
+          "title": "Scariest Roblox Horror Games You NEED To Play With Friends 😱 #roblox #horror #robloxgames",
+          "id": "5x4oc1pMjOI",
+          "views": 1772449,
+          "channel": "robloxcape",
+          "thumb": "https://i.ytimg.com/vi/5x4oc1pMjOI/mqdefault.jpg"
+        },
+        "newest": "2026-12-20T07:30:31Z",
+        "deltaViews": 1384725,
+        "deltaVideos": 2,
+        "pct": 40,
+        "status": "climbing",
+        "score": 47
+      },
+      {
+        "name": "GTA",
         "known": false,
         "videos": 2,
-        "views": 645120,
-        "likes": 13466,
+        "views": 276233,
+        "likes": 4263,
         "channels": 2,
         "top": {
-          "title": "The Christmas Incident Of 1990",
-          "id": "RAYsDVioXGE",
-          "views": 431530,
-          "channel": "Found_footage_mf",
-          "thumb": "https://i.ytimg.com/vi/RAYsDVioXGE/mqdefault.jpg"
+          "title": "GTA 6 Is Secretly a Horror Game..",
+          "id": "vRdryQBjrpA",
+          "views": 245070,
+          "channel": "Hollow",
+          "thumb": "https://i.ytimg.com/vi/vRdryQBjrpA/mqdefault.jpg"
         },
-        "newest": "2026-12-11T23:00:17Z",
+        "newest": "2026-12-15T23:00:31Z",
         "deltaViews": null,
         "deltaVideos": null,
         "pct": null,
         "status": "new",
-        "score": 48
+        "score": 47
       },
       {
-        "name": "Funniest horrorgaming",
-        "known": false,
-        "videos": 2,
-        "views": 108974,
-        "likes": 2653,
-        "channels": 2,
-        "top": {
-          "title": "Top 3 Funniest Horror Game Moments😭✌️(I CAN'T GET OVER THIS BRO!💀) #horrorgaming #shorts",
-          "id": "0fDBT1_g2lo",
-          "views": 105161,
-          "channel": "TheOneWhoRanks",
-          "thumb": "https://i.ytimg.com/vi/0fDBT1_g2lo/mqdefault.jpg"
-        },
-        "newest": "2026-12-13T10:24:12Z",
-        "deltaViews": null,
-        "deltaVideos": null,
-        "pct": null,
-        "status": "new",
-        "score": 46
-      },
-      {
-        "name": "Umigari",
+        "name": "Platform 8",
         "known": true,
         "videos": 1,
-        "views": 8421,
-        "likes": 273,
+        "views": 196258,
+        "likes": 167,
         "channels": 1,
         "top": {
-          "title": "Je voulais juste pêcher des poissons à la base... ( Chilla's Art - Umigari )",
-          "id": "1zzAjQDR3xg",
-          "views": 8421,
-          "channel": "Amlo Replay",
-          "thumb": "https://i.ytimg.com/vi/1zzAjQDR3xg/mqdefault.jpg"
+          "title": "🔴Platform 8 Horror Gameplay live | Scary Survival horror #shortsfeed #shortslive #grannylivestream",
+          "id": "_kfVnH0ebfQ",
+          "views": 196258,
+          "channel": "Anjali gaming",
+          "thumb": "https://i.ytimg.com/vi/_kfVnH0ebfQ/mqdefault.jpg"
         },
-        "newest": "2026-12-18T17:05:17Z",
+        "newest": "2026-12-13T19:01:38Z",
         "deltaViews": null,
         "deltaVideos": null,
         "pct": null,
         "status": "new",
-        "score": 41
+        "score": 45
+      },
+      {
+        "name": "Roblox Stories",
+        "known": false,
+        "videos": 4,
+        "views": 3528358,
+        "likes": 63756,
+        "channels": 4,
+        "top": {
+          "title": "Roblox Horror Stories Do Not scare Me (they terrify me)",
+          "id": "J_byBTe-u9k",
+          "views": 1214674,
+          "channel": "Kubz Scouts",
+          "thumb": "https://i.ytimg.com/vi/J_byBTe-u9k/mqdefault.jpg"
+        },
+        "newest": "2026-12-15T23:01:18Z",
+        "deltaViews": 1575433,
+        "deltaVideos": 2,
+        "pct": 81,
+        "status": "climbing",
+        "score": 42
       },
       {
         "name": "Fears to Fathom",
         "known": true,
         "videos": 1,
-        "views": 4397,
-        "likes": 131,
+        "views": 6994,
+        "likes": 180,
         "channels": 1,
         "top": {
           "title": "Why Fears to Fathom & Chilla's Art Are So Unsettling",
           "id": "mjkutTJTktM",
-          "views": 4397,
+          "views": 6994,
           "channel": "OverDark",
           "thumb": "https://i.ytimg.com/vi/mjkutTJTktM/mqdefault.jpg"
         },
         "newest": "2026-12-18T16:00:07Z",
-        "deltaViews": null,
-        "deltaVideos": null,
+        "deltaViews": 2597,
+        "deltaVideos": 0,
         "pct": null,
-        "status": "new",
-        "score": 40
+        "status": "steady",
+        "score": 41
+      },
+      {
+        "name": "The Backrooms",
+        "known": true,
+        "videos": 8,
+        "views": 1616926,
+        "likes": 48813,
+        "channels": 8,
+        "top": {
+          "title": "I Need To Clean The Backrooms While Im Being Watched By This Ugly Dude",
+          "id": "VkLSK74j2e4",
+          "views": 630148,
+          "channel": "Kubz Scouts",
+          "thumb": "https://i.ytimg.com/vi/VkLSK74j2e4/mqdefault.jpg"
+        },
+        "newest": "2026-12-18T01:56:08Z",
+        "deltaViews": 182675,
+        "deltaVideos": 1,
+        "pct": 13,
+        "status": "steady",
+        "score": 37
+      },
+      {
+        "name": "Ranking",
+        "known": false,
+        "videos": 7,
+        "views": 1268334,
+        "likes": 24183,
+        "channels": 7,
+        "top": {
+          "title": "Ranking the Funniest Liminal Train Roblox Moments #roblox #robloxhorror",
+          "id": "BECB4mAdhkI",
+          "views": 648790,
+          "channel": "TheCrazyRanker",
+          "thumb": "https://i.ytimg.com/vi/BECB4mAdhkI/mqdefault.jpg"
+        },
+        "newest": "2026-12-19T13:58:38Z",
+        "deltaViews": -1063393,
+        "deltaVideos": -2,
+        "pct": -46,
+        "status": "cooling",
+        "score": 32
       },
       {
         "name": "The Classrooms Live",
         "known": false,
-        "videos": 18,
-        "views": 22760645,
-        "likes": 756,
+        "videos": 21,
+        "views": 28607563,
+        "likes": 755,
         "channels": 2,
         "top": {
           "title": "The Classrooms Live || Horror Gameplay #shortslive #shortsfeed #ishowspeed  #short #horrorr",
           "id": "CxjmGdyDafw",
-          "views": 2307092,
+          "views": 2307236,
           "channel": "SFG GAMING YT",
           "thumb": "https://i.ytimg.com/vi/CxjmGdyDafw/mqdefault.jpg"
         },
-        "newest": "2026-12-19T10:22:37Z",
-        "deltaViews": 10018831,
-        "deltaVideos": 7,
-        "pct": 79,
-        "status": "climbing",
-        "score": 39
-      },
-      {
-        "name": "Roblox",
-        "known": false,
-        "videos": 9,
-        "views": 3424318,
-        "likes": 51451,
-        "channels": 9,
-        "top": {
-          "title": "Scariest Roblox Horror Games You NEED To Play With Friends 😱 #roblox #horror #robloxgames",
-          "id": "5x4oc1pMjOI",
-          "views": 1692967,
-          "channel": "robloxcape",
-          "thumb": "https://i.ytimg.com/vi/5x4oc1pMjOI/mqdefault.jpg"
-        },
-        "newest": "2026-12-16T04:56:58Z",
-        "deltaViews": -1674964,
-        "deltaVideos": -1,
-        "pct": -33,
-        "status": "cooling",
-        "score": 37
+        "newest": "2026-12-20T10:38:30Z",
+        "deltaViews": 5846918,
+        "deltaVideos": 3,
+        "pct": 26,
+        "status": "steady",
+        "score": 29
       },
       {
         "name": "Spot",
         "known": false,
         "videos": 7,
-        "views": 53675,
-        "likes": 308,
+        "views": 56652,
+        "likes": 334,
         "channels": 7,
         "top": {
           "title": "Spot the difference 🧸😶 Would you see it moving? #roblox  #horror #robloxgames",
           "id": "rjHAnUYtzF8",
-          "views": 23624,
+          "views": 23680,
           "channel": "Animated Explorers",
           "thumb": "https://i.ytimg.com/vi/rjHAnUYtzF8/mqdefault.jpg"
         },
         "newest": "2026-12-19T06:41:58Z",
-        "deltaViews": 16641,
-        "deltaVideos": 2,
-        "pct": 45,
-        "status": "climbing",
-        "score": 36
-      },
-      {
-        "name": "The Backrooms",
-        "known": true,
-        "videos": 7,
-        "views": 1434251,
-        "likes": 45316,
-        "channels": 7,
-        "top": {
-          "title": "I Need To Clean The Backrooms While Im Being Watched By This Ugly Dude",
-          "id": "VkLSK74j2e4",
-          "views": 617331,
-          "channel": "Kubz Scouts",
-          "thumb": "https://i.ytimg.com/vi/VkLSK74j2e4/mqdefault.jpg"
-        },
-        "newest": "2026-12-18T01:56:08Z",
-        "deltaViews": 136710,
+        "deltaViews": 2977,
         "deltaVideos": 0,
-        "pct": 11,
+        "pct": 6,
         "status": "steady",
-        "score": 34
-      },
-      {
-        "name": "Ranking",
-        "known": false,
-        "videos": 9,
-        "views": 2331727,
-        "likes": 51343,
-        "channels": 7,
-        "top": {
-          "title": "Ranking the Best Metro Anomaly Moments Pt.5 🥶🔥",
-          "id": "3xNA2XolCVE",
-          "views": 1111921,
-          "channel": "Voyeagerr",
-          "thumb": "https://i.ytimg.com/vi/3xNA2XolCVE/mqdefault.jpg"
-        },
-        "newest": "2026-12-15T09:56:23Z",
-        "deltaViews": 71451,
-        "deltaVideos": 0,
-        "pct": 3,
-        "status": "steady",
-        "score": 33
+        "score": 29
       },
       {
         "name": "LIVE",
         "known": false,
-        "videos": 24,
-        "views": 26267591,
-        "likes": 36333,
+        "videos": 27,
+        "views": 29407100,
+        "likes": 42607,
         "channels": 3,
         "top": {
           "title": "LIVE: The Classroom Horror Game 😱 | Can We Escape? #shorts #horror #theclassrooms",
           "id": "W_S-yLH95Pw",
-          "views": 3701637,
+          "views": 3699039,
           "channel": "SunilGG",
           "thumb": "https://i.ytimg.com/vi/W_S-yLH95Pw/mqdefault.jpg"
         },
-        "newest": "2026-12-19T04:03:56Z",
-        "deltaViews": 1620940,
-        "deltaVideos": 4,
-        "pct": 7,
+        "newest": "2026-12-20T07:09:32Z",
+        "deltaViews": 3139509,
+        "deltaVideos": 3,
+        "pct": 12,
         "status": "steady",
         "score": 28
-      },
-      {
-        "name": "The Roblox",
-        "known": false,
-        "videos": 6,
-        "views": 2329987,
-        "likes": 49895,
-        "channels": 3,
-        "top": {
-          "title": "THE BEST ROBLOX HORROR GAMES",
-          "id": "Ig8sXSYUyaM",
-          "views": 719159,
-          "channel": "Optical Studios",
-          "thumb": "https://i.ytimg.com/vi/Ig8sXSYUyaM/mqdefault.jpg"
-        },
-        "newest": "2026-12-17T18:37:19Z",
-        "deltaViews": 260529,
-        "deltaVideos": 1,
-        "pct": 13,
-        "status": "steady",
-        "score": 27
-      },
-      {
-        "name": "Survive",
-        "known": false,
-        "videos": 4,
-        "views": 1312353,
-        "likes": 10263,
-        "channels": 4,
-        "top": {
-          "title": "Can I Survive This ANOMALY Test? 😱",
-          "id": "Fb6Xzu_eNAc",
-          "views": 1050454,
-          "channel": "The Savage Square",
-          "thumb": "https://i.ytimg.com/vi/Fb6Xzu_eNAc/mqdefault.jpg"
-        },
-        "newest": "2026-12-15T03:30:24Z",
-        "deltaViews": 85275,
-        "deltaVideos": 1,
-        "pct": 7,
-        "status": "steady",
-        "score": 27
-      },
-      {
-        "name": "Poppy Playtime",
-        "known": true,
-        "videos": 5,
-        "views": 459674,
-        "likes": 9462,
-        "channels": 5,
-        "top": {
-          "title": "Poppy Playtime 6 Just Got LEAKED 💀🪦 #shorts",
-          "id": "vEM1pT0BXvE",
-          "views": 227774,
-          "channel": "Reapz",
-          "thumb": "https://i.ytimg.com/vi/vEM1pT0BXvE/mqdefault.jpg"
-        },
-        "newest": "2026-12-19T01:30:39Z",
-        "deltaViews": 9387,
-        "deltaVideos": 0,
-        "pct": 2,
-        "status": "steady",
-        "score": 27
       },
       {
         "name": "Resident Evil Veronica",
         "known": false,
         "videos": 3,
-        "views": 7169414,
-        "likes": 159882,
+        "views": 7244604,
+        "likes": 160853,
         "channels": 3,
         "top": {
           "title": "Resident Evil Veronica - 2nd Trailer",
           "id": "6sOCTAhI3aM",
-          "views": 4064262,
+          "views": 4115742,
           "channel": "Resident Evil",
           "thumb": "https://i.ytimg.com/vi/6sOCTAhI3aM/mqdefault.jpg"
         },
         "newest": "2026-12-11T05:16:05Z",
-        "deltaViews": 87560,
+        "deltaViews": 75190,
         "deltaVideos": 0,
         "pct": 1,
         "status": "steady",
         "score": 26
       },
       {
-        "name": "Snowed Under",
-        "known": true,
-        "videos": 1,
-        "views": 20421,
-        "likes": 50,
-        "channels": 1,
-        "top": {
-          "title": "【ホラー実況】雪かきが怖すぎる！？チラズアート新作『雪葬（Snowed Under）』に宇宙一のハッピーギャルが挑戦！【前編】【星ノ宮ミルコ】",
-          "id": "LqWVDVJl0D0",
-          "views": 20421,
-          "channel": "アニメタイムズ",
-          "thumb": "https://i.ytimg.com/vi/LqWVDVJl0D0/mqdefault.jpg"
-        },
-        "newest": "2026-12-18T12:00:09Z",
-        "deltaViews": 7933,
-        "deltaVideos": 0,
-        "pct": 64,
-        "status": "climbing",
-        "score": 26
-      },
-      {
-        "name": "Choose",
+        "name": "THE ROBLOX",
         "known": false,
-        "videos": 2,
-        "views": 3826015,
-        "likes": 86680,
-        "channels": 2,
+        "videos": 6,
+        "views": 2470501,
+        "likes": 53140,
+        "channels": 3,
         "top": {
-          "title": "Choose The CORRECT DOOR…or You’re DONE 👁️🚪 #backrooms #backroom #dreamcore #horror #liminalspace",
-          "id": "cAlQMiHrXPU",
-          "views": 3473388,
-          "channel": "Honeysito English",
-          "thumb": "https://i.ytimg.com/vi/cAlQMiHrXPU/mqdefault.jpg"
+          "title": "THE BEST ROBLOX HORROR GAMES",
+          "id": "Ig8sXSYUyaM",
+          "views": 813154,
+          "channel": "Optical Studios",
+          "thumb": "https://i.ytimg.com/vi/Ig8sXSYUyaM/mqdefault.jpg"
         },
-        "newest": "2026-12-12T18:00:17Z",
-        "deltaViews": -1933961,
-        "deltaVideos": -1,
-        "pct": -34,
-        "status": "cooling",
-        "score": 23
+        "newest": "2026-12-17T18:37:19Z",
+        "deltaViews": 140514,
+        "deltaVideos": 0,
+        "pct": 6,
+        "status": "steady",
+        "score": 26
       },
       {
         "name": "name Survive",
         "known": false,
         "videos": 3,
-        "views": 3231853,
-        "likes": 36047,
+        "views": 3406229,
+        "likes": 38960,
         "channels": 2,
         "top": {
           "title": "Game name: Survive The Liminal (Roblox) #roblox #robloxgames #horror #robloxhorror",
           "id": "g46MfDtP-94",
-          "views": 1533684,
+          "views": 1685454,
           "channel": "MATRIX Jr",
           "thumb": "https://i.ytimg.com/vi/g46MfDtP-94/mqdefault.jpg"
         },
         "newest": "2026-12-12T12:45:51Z",
-        "deltaViews": 125975,
+        "deltaViews": 174376,
         "deltaVideos": 0,
-        "pct": 4,
+        "pct": 5,
         "status": "steady",
-        "score": 23
+        "score": 24
       },
       {
-        "name": "SUZY",
+        "name": "Poppy Playtime",
+        "known": true,
+        "videos": 4,
+        "views": 396732,
+        "likes": 12284,
+        "channels": 3,
+        "top": {
+          "title": "Poppy Playtime 6 Just Got LEAKED 💀🪦 #shorts",
+          "id": "vEM1pT0BXvE",
+          "views": 229337,
+          "channel": "Reapz",
+          "thumb": "https://i.ytimg.com/vi/vEM1pT0BXvE/mqdefault.jpg"
+        },
+        "newest": "2026-12-19T13:33:25Z",
+        "deltaViews": -62942,
+        "deltaVideos": -1,
+        "pct": -14,
+        "status": "steady",
+        "score": 22
+      },
+      {
+        "name": "Let Humans",
         "known": false,
         "videos": 2,
-        "views": 1498185,
-        "likes": 20604,
+        "views": 205488,
+        "likes": 4382,
         "channels": 2,
         "top": {
-          "title": "Do What Suzy Says Or Die?!",
-          "id": "V6ke4R6KVMY",
-          "views": 1333301,
-          "channel": "Joe Bart Games",
-          "thumb": "https://i.ytimg.com/vi/V6ke4R6KVMY/mqdefault.jpg"
+          "title": "Horror Game Where You Must Only Let Humans In The Elevator - The Last Elevator / 2 Horror Games",
+          "id": "27ZVgA685Pk",
+          "views": 175472,
+          "channel": "ManlyBadassHero",
+          "thumb": "https://i.ytimg.com/vi/27ZVgA685Pk/mqdefault.jpg"
         },
-        "newest": "2026-12-12T16:35:33Z",
-        "deltaViews": 50042,
+        "newest": "2026-12-16T18:00:16Z",
+        "deltaViews": 29977,
         "deltaVideos": 0,
-        "pct": 3,
+        "pct": 17,
         "status": "steady",
         "score": 22
       },
@@ -409,62 +346,20 @@
         "name": "MONKROT",
         "known": false,
         "videos": 2,
-        "views": 453183,
-        "likes": 7045,
+        "views": 461153,
+        "likes": 7121,
         "channels": 2,
         "top": {
           "title": "MONKROT JUST RELEASED!!!  #gorillatag  #gorillatagquest #vr #monkrot",
           "id": "iUGPY9eAvK0",
-          "views": 299083,
+          "views": 303214,
           "channel": "Ap3xOnYt",
           "thumb": "https://i.ytimg.com/vi/iUGPY9eAvK0/mqdefault.jpg"
         },
         "newest": "2026-12-13T01:14:12Z",
-        "deltaViews": 10848,
+        "deltaViews": 7970,
         "deltaVideos": 0,
         "pct": 2,
-        "status": "steady",
-        "score": 21
-      },
-      {
-        "name": "Let Humans",
-        "known": false,
-        "videos": 2,
-        "views": 175511,
-        "likes": 3889,
-        "channels": 2,
-        "top": {
-          "title": "Horror Game Where You Must Only Let Humans In The Elevator - The Last Elevator / 2 Horror Games",
-          "id": "27ZVgA685Pk",
-          "views": 147643,
-          "channel": "ManlyBadassHero",
-          "thumb": "https://i.ytimg.com/vi/27ZVgA685Pk/mqdefault.jpg"
-        },
-        "newest": "2026-12-16T18:00:16Z",
-        "deltaViews": 16708,
-        "deltaVideos": 0,
-        "pct": 11,
-        "status": "steady",
-        "score": 21
-      },
-      {
-        "name": "I'm on Observation Duty",
-        "known": true,
-        "videos": 3,
-        "views": 139056,
-        "likes": 3396,
-        "channels": 3,
-        "top": {
-          "title": "【４人】最終ステージ！本気の監視カメラ異変報告『I'm on Observation Duty 8』",
-          "id": "ETfKDSxbRxo",
-          "views": 69120,
-          "channel": "フジ工房",
-          "thumb": "https://i.ytimg.com/vi/ETfKDSxbRxo/mqdefault.jpg"
-        },
-        "newest": "2026-12-15T07:17:28Z",
-        "deltaViews": 1315,
-        "deltaVideos": 0,
-        "pct": 1,
         "status": "steady",
         "score": 21
       },
@@ -472,83 +367,125 @@
         "name": "BACKROOMS",
         "known": false,
         "videos": 2,
-        "views": 390994,
-        "likes": 11691,
+        "views": 394436,
+        "likes": 11740,
         "channels": 2,
         "top": {
           "title": "BACKROOMS #28",
           "id": "qg20mziptTM",
-          "views": 308308,
+          "views": 310791,
           "channel": "LUCREW",
           "thumb": "https://i.ytimg.com/vi/qg20mziptTM/mqdefault.jpg"
         },
         "newest": "2026-12-07T16:44:50Z",
-        "deltaViews": 4295,
+        "deltaViews": 3442,
         "deltaVideos": 0,
         "pct": 1,
         "status": "steady",
         "score": 20
       },
       {
-        "name": "Human",
+        "name": "Survive",
         "known": false,
         "videos": 2,
-        "views": 62691,
-        "likes": 4365,
+        "views": 285031,
+        "likes": 2551,
         "channels": 2,
         "top": {
-          "title": "Are They Human? | NO MORE SEATS | Indie Horror Game",
-          "id": "LVBhVqcuduQ",
-          "views": 40155,
-          "channel": "CJUGames",
-          "thumb": "https://i.ytimg.com/vi/LVBhVqcuduQ/mqdefault.jpg"
+          "title": "Can We Survive the Scariest Anomaly Train in Roblox?",
+          "id": "aN6Mkym7Rp4",
+          "views": 166230,
+          "channel": "alFA Plays",
+          "thumb": "https://i.ytimg.com/vi/aN6Mkym7Rp4/mqdefault.jpg"
         },
-        "newest": "2026-12-15T18:00:28Z",
-        "deltaViews": 2278,
-        "deltaVideos": 0,
-        "pct": 4,
-        "status": "steady",
-        "score": 19
+        "newest": "2026-12-19T10:42:07Z",
+        "deltaViews": -1027322,
+        "deltaVideos": -2,
+        "pct": -78,
+        "status": "cooling",
+        "score": 20
       },
       {
         "name": "Nun Massacre",
         "known": true,
         "videos": 1,
-        "views": 55471,
-        "likes": 1094,
+        "views": 68192,
+        "likes": 1298,
         "channels": 1,
         "top": {
           "title": "Nun massacre multiplayer genuinely destroyed us💔",
           "id": "wf2-vy2aFPo",
-          "views": 55471,
+          "views": 68192,
           "channel": "Gabel",
           "thumb": "https://i.ytimg.com/vi/wf2-vy2aFPo/mqdefault.jpg"
         },
         "newest": "2026-12-15T17:12:22Z",
-        "deltaViews": 9676,
+        "deltaViews": 12721,
         "deltaVideos": 0,
-        "pct": 21,
+        "pct": 23,
         "status": "steady",
-        "score": 19
+        "score": 20
       },
       {
         "name": "Deathground",
         "known": true,
         "videos": 1,
-        "views": 99388,
-        "likes": 2505,
+        "views": 105587,
+        "likes": 2641,
         "channels": 1,
         "top": {
           "title": "I’m Cooked..#trex #deathground #shorts #gameplay #gaming #letsplay #viral #fyp #dinosaurs #games",
           "id": "UNuEcIwuD9Q",
-          "views": 99388,
+          "views": 105587,
           "channel": "FミralΦHunt",
           "thumb": "https://i.ytimg.com/vi/UNuEcIwuD9Q/mqdefault.jpg"
         },
         "newest": "2026-12-09T10:06:35Z",
-        "deltaViews": 7340,
+        "deltaViews": 6199,
         "deltaVideos": 0,
-        "pct": 8,
+        "pct": 6,
+        "status": "steady",
+        "score": 18
+      },
+      {
+        "name": "I'm on Observation Duty",
+        "known": true,
+        "videos": 2,
+        "views": 73965,
+        "likes": 1481,
+        "channels": 2,
+        "top": {
+          "title": "【４人】最終ステージ！本気の監視カメラ異変報告『I'm on Observation Duty 8』",
+          "id": "ETfKDSxbRxo",
+          "views": 69815,
+          "channel": "フジ工房",
+          "thumb": "https://i.ytimg.com/vi/ETfKDSxbRxo/mqdefault.jpg"
+        },
+        "newest": "2026-12-15T07:17:28Z",
+        "deltaViews": -65091,
+        "deltaVideos": -1,
+        "pct": -47,
+        "status": "cooling",
+        "score": 18
+      },
+      {
+        "name": "Umigari",
+        "known": true,
+        "videos": 1,
+        "views": 10613,
+        "likes": 346,
+        "channels": 1,
+        "top": {
+          "title": "Je voulais juste pêcher des poissons à la base... ( Chilla's Art - Umigari )",
+          "id": "1zzAjQDR3xg",
+          "views": 10613,
+          "channel": "Amlo Replay",
+          "thumb": "https://i.ytimg.com/vi/1zzAjQDR3xg/mqdefault.jpg"
+        },
+        "newest": "2026-12-18T17:05:17Z",
+        "deltaViews": 2192,
+        "deltaVideos": 0,
+        "pct": 26,
         "status": "steady",
         "score": 18
       },
@@ -556,88 +493,77 @@
         "name": "The Kidnap",
         "known": true,
         "videos": 1,
-        "views": 101461,
-        "likes": 2467,
+        "views": 104116,
+        "likes": 2502,
         "channels": 1,
         "top": {
           "title": "มีเด็กหายในคืนฝนตก | The Kidnap 誘拐事件 : Chilla's Art",
           "id": "jSi53PQpH5I",
-          "views": 101461,
+          "views": 104116,
           "channel": "PIGCEL",
           "thumb": "https://i.ytimg.com/vi/jSi53PQpH5I/mqdefault.jpg"
         },
         "newest": "2026-12-11T12:00:28Z",
-        "deltaViews": 3055,
+        "deltaViews": 2655,
         "deltaVideos": 0,
         "pct": 3,
         "status": "steady",
         "score": 17
       },
       {
-        "name": "The Closing Shift",
+        "name": "Snowed Under",
         "known": true,
-        "videos": 2,
-        "views": 9240,
-        "likes": 290,
-        "channels": 2,
+        "videos": 1,
+        "views": 22463,
+        "likes": 57,
+        "channels": 1,
         "top": {
-          "title": "NUNCA VENDAS CAFÉ DE NOCHE | The Closing Shift",
-          "id": "JvPbpkRvSSo",
-          "views": 5203,
-          "channel": "Ghoulhex+",
-          "thumb": "https://i.ytimg.com/vi/JvPbpkRvSSo/mqdefault.jpg"
+          "title": "【ホラー実況】雪かきが怖すぎる！？チラズアート新作『雪葬（Snowed Under）』に宇宙一のハッピーギャルが挑戦！【前編】【星ノ宮ミルコ】",
+          "id": "LqWVDVJl0D0",
+          "views": 22463,
+          "channel": "アニメタイムズ",
+          "thumb": "https://i.ytimg.com/vi/LqWVDVJl0D0/mqdefault.jpg"
         },
-        "newest": "2026-12-09T15:00:21Z",
-        "deltaViews": 87,
+        "newest": "2026-12-18T12:00:09Z",
+        "deltaViews": 2042,
         "deltaVideos": 0,
-        "pct": 1,
+        "pct": 10,
         "status": "steady",
         "score": 16
       },
       {
-        "name": "Mouthwashing",
+        "name": "The Closing Shift",
         "known": true,
-        "videos": 1,
-        "views": 17737,
-        "likes": 195,
-        "channels": 1,
+        "videos": 2,
+        "views": 9300,
+        "likes": 292,
+        "channels": 2,
         "top": {
-          "title": "Mouthwashing, Now That The Dust Has Settled",
-          "id": "lLjNlpRKx08",
-          "views": 17737,
-          "channel": "Lonesome Holiday",
-          "thumb": "https://i.ytimg.com/vi/lLjNlpRKx08/mqdefault.jpg"
+          "title": "NUNCA VENDAS CAFÉ DE NOCHE | The Closing Shift",
+          "id": "JvPbpkRvSSo",
+          "views": 5235,
+          "channel": "Ghoulhex+",
+          "thumb": "https://i.ytimg.com/vi/JvPbpkRvSSo/mqdefault.jpg"
         },
-        "newest": "2026-12-14T13:21:41Z",
-        "deltaViews": 1080,
+        "newest": "2026-12-09T15:00:21Z",
+        "deltaViews": 60,
         "deltaVideos": 0,
-        "pct": 6,
+        "pct": 1,
         "status": "steady",
-        "score": 15
+        "score": 16
       }
     ],
-    "videoCount": 611,
+    "videoCount": 608,
     "topVideos": [
-      {
-        "id": "qiQQC3mxq_E",
-        "title": "Hype Trailer: The Game Awards 2026 (LIVE TODAY!)",
-        "channel": "thegameawards",
-        "channelId": "UCqDS7KWjAPKv-7ZSlro9OiQ",
-        "published": "2026-12-06T16:45:09Z",
-        "views": 34771613,
-        "likes": 39425,
-        "comments": 2990,
-        "thumb": "https://i.ytimg.com/vi/qiQQC3mxq_E/mqdefault.jpg"
-      },
       {
         "id": "2BzzL39yxYU",
         "title": "THE GAME AWARDS 2026: Official Livestream (The Weeknd, The Witcher 4, Lady Gaga, BioShock)",
         "channel": "thegameawards",
         "channelId": "UCqDS7KWjAPKv-7ZSlro9OiQ",
         "published": "2026-12-11T04:44:00Z",
-        "views": 28484194,
-        "likes": 319193,
-        "comments": 3321,
+        "views": 28505645,
+        "likes": 319387,
+        "comments": 3324,
         "thumb": "https://i.ytimg.com/vi/2BzzL39yxYU/mqdefault.jpg"
       },
       {
@@ -646,21 +572,10 @@
         "channel": "BriannaRB",
         "channelId": "UCqgs63hBypR0dZ4emJcqysA",
         "published": "2026-12-09T05:00:37Z",
-        "views": 9422880,
-        "likes": 124124,
-        "comments": 1293,
+        "views": 9828472,
+        "likes": 127776,
+        "comments": 1319,
         "thumb": "https://i.ytimg.com/vi/ZzHcrnpScfI/mqdefault.jpg"
-      },
-      {
-        "id": "R1rUXtGwKHc",
-        "title": "He didn't make it 😭  #gilla #roblox #cheesepull #gillavr #vr #gorillatag #vrchat #gtag #gtagvr",
-        "channel": "Krix",
-        "channelId": "UCe5OWHaAIUm8IeSttVDXqWw",
-        "published": "2026-12-12T21:04:31Z",
-        "views": 9102212,
-        "likes": 35177,
-        "comments": 711,
-        "thumb": "https://i.ytimg.com/vi/R1rUXtGwKHc/mqdefault.jpg"
       },
       {
         "id": "h9pmT1YDThE",
@@ -668,10 +583,21 @@
         "channel": "Krix",
         "channelId": "UCe5OWHaAIUm8IeSttVDXqWw",
         "published": "2026-12-15T00:50:10Z",
-        "views": 8495416,
-        "likes": 39289,
-        "comments": 1177,
+        "views": 9251968,
+        "likes": 42688,
+        "comments": 1199,
         "thumb": "https://i.ytimg.com/vi/h9pmT1YDThE/mqdefault.jpg"
+      },
+      {
+        "id": "R1rUXtGwKHc",
+        "title": "He didn't make it 😭  #gilla #roblox #cheesepull #gillavr #vr #gorillatag #vrchat #gtag #gtagvr",
+        "channel": "Krix",
+        "channelId": "UCe5OWHaAIUm8IeSttVDXqWw",
+        "published": "2026-12-12T21:04:31Z",
+        "views": 9221933,
+        "likes": 35590,
+        "comments": 713,
+        "thumb": "https://i.ytimg.com/vi/R1rUXtGwKHc/mqdefault.jpg"
       },
       {
         "id": "FAYWpLp27IY",
@@ -679,9 +605,9 @@
         "channel": "JAYVON",
         "channelId": "UCATH4ll7o3SB-Kmrihl2PoA",
         "published": "2026-12-08T23:15:39Z",
-        "views": 8023688,
-        "likes": 212925,
-        "comments": 1331,
+        "views": 8143046,
+        "likes": 215734,
+        "comments": 1338,
         "thumb": "https://i.ytimg.com/vi/FAYWpLp27IY/mqdefault.jpg"
       },
       {
@@ -690,9 +616,9 @@
         "channel": "Techno Gamerz",
         "channelId": "UCX8pnu3DYUnx8qy8V_c6oHg",
         "published": "2026-12-17T03:55:40Z",
-        "views": 7024732,
-        "likes": 145362,
-        "comments": 9297,
+        "views": 7645663,
+        "likes": 153470,
+        "comments": 9587,
         "thumb": "https://i.ytimg.com/vi/vRWLtPkVn2U/mqdefault.jpg"
       },
       {
@@ -701,9 +627,9 @@
         "channel": "Markiplier",
         "channelId": "UC7_YxT-KID8kRbqZo7MyscQ",
         "published": "2026-12-07T21:27:04Z",
-        "views": 6480901,
-        "likes": 143206,
-        "comments": 5587,
+        "views": 6639956,
+        "likes": 146177,
+        "comments": 5674,
         "thumb": "https://i.ytimg.com/vi/8SZsCqtGlzY/mqdefault.jpg"
       },
       {
@@ -712,21 +638,10 @@
         "channel": "Baseplate",
         "channelId": "UCwlYeoiJsel60-S2zKrN2lA",
         "published": "2026-12-10T04:00:39Z",
-        "views": 5975704,
-        "likes": 172637,
-        "comments": 2019,
+        "views": 6032223,
+        "likes": 174779,
+        "comments": 2046,
         "thumb": "https://i.ytimg.com/vi/lvP2Mu40P9o/mqdefault.jpg"
-      },
-      {
-        "id": "XDNb6jwhkJU",
-        "title": "Viral Free Fire Comedy Creators #shortsfeed #fffunny",
-        "channel": "rajput Gamer ",
-        "channelId": "UCgCT3sSeo7aFraA3DTiAj2Q",
-        "published": "2026-12-06T04:53:30Z",
-        "views": 5239925,
-        "likes": 90744,
-        "comments": 564,
-        "thumb": "https://i.ytimg.com/vi/XDNb6jwhkJU/mqdefault.jpg"
       },
       {
         "id": "C7wtJbwdj8g",
@@ -734,32 +649,21 @@
         "channel": "Aayu and Pihu Show",
         "channelId": "UCFcBAGR0drI3F15EhMFjuTg",
         "published": "2026-12-12T08:30:11Z",
-        "views": 5114408,
-        "likes": 35273,
-        "comments": 5754,
+        "views": 5181082,
+        "likes": 35430,
+        "comments": 5766,
         "thumb": "https://i.ytimg.com/vi/C7wtJbwdj8g/mqdefault.jpg"
       },
       {
-        "id": "sFr789TlKXA",
-        "title": "Animal Hospital In Real Life 2",
-        "channel": "Shiloh & Bros",
-        "channelId": "UCn3AViOfcFN4zIICMC5hvPg",
-        "published": "2026-12-11T15:04:42Z",
-        "views": 4743412,
-        "likes": 59801,
-        "comments": 15138,
-        "thumb": "https://i.ytimg.com/vi/sFr789TlKXA/mqdefault.jpg"
-      },
-      {
-        "id": "i-bDzLl0d1g",
-        "title": "Ranking Gilla Horror Game Moments",
-        "channel": "SianoBlox",
-        "channelId": "UCM8YjgUiiCqCzoZfjdxe9DA",
-        "published": "2026-12-06T17:00:25Z",
-        "views": 4470592,
-        "likes": 32942,
-        "comments": 675,
-        "thumb": "https://i.ytimg.com/vi/i-bDzLl0d1g/mqdefault.jpg"
+        "id": "I2kAY1Jvtwk",
+        "title": "piu piu piu piu piu piu - game : Survive the Liminal Train #roblox",
+        "channel": "BriannaRB",
+        "channelId": "UCqgs63hBypR0dZ4emJcqysA",
+        "published": "2026-12-14T23:00:37Z",
+        "views": 4231012,
+        "likes": 42247,
+        "comments": 1841,
+        "thumb": "https://i.ytimg.com/vi/I2kAY1Jvtwk/mqdefault.jpg"
       },
       {
         "id": "6sOCTAhI3aM",
@@ -767,9 +671,9 @@
         "channel": "Resident Evil",
         "channelId": "UCS2iGSouOopNHXFBcWtBQiA",
         "published": "2026-12-11T04:47:28Z",
-        "views": 4064262,
-        "likes": 110912,
-        "comments": 4976,
+        "views": 4115742,
+        "likes": 111710,
+        "comments": 5007,
         "thumb": "https://i.ytimg.com/vi/6sOCTAhI3aM/mqdefault.jpg"
       },
       {
@@ -778,43 +682,10 @@
         "channel": "IGN",
         "channelId": "UCKy1dAqELo0zrOtPkf0eTMw",
         "published": "2026-12-11T03:54:02Z",
-        "views": 3772948,
-        "likes": 62002,
-        "comments": 5571,
+        "views": 3808410,
+        "likes": 62162,
+        "comments": 5576,
         "thumb": "https://i.ytimg.com/vi/upEs-kMkWqA/mqdefault.jpg"
-      },
-      {
-        "id": "qEkYmGlLchw",
-        "title": "SKIBIDI AMMA (DO NOT PLAY)💀",
-        "channel": "Shashank AFK",
-        "channelId": "UCCQ1FDI8sNvvd36H1Vpfgtg",
-        "published": "2026-12-09T04:19:34Z",
-        "views": 3772151,
-        "likes": 7358,
-        "comments": 121,
-        "thumb": "https://i.ytimg.com/vi/qEkYmGlLchw/mqdefault.jpg"
-      },
-      {
-        "id": "bsllLbBNNLo",
-        "title": "Best VR Games 2026-2023",
-        "channel": "𝑅𝑜𝓌𝒹𝓎",
-        "channelId": "UCBWcvUh1LAxrJQHVzGHEC7w",
-        "published": "2026-12-06T04:25:02Z",
-        "views": 3735896,
-        "likes": 21863,
-        "comments": 1925,
-        "thumb": "https://i.ytimg.com/vi/bsllLbBNNLo/mqdefault.jpg"
-      },
-      {
-        "id": "my_iOMNa2vs",
-        "title": "Girls sleepover turned into FNAF 4 #fnaf #horror #fivenightsatfreddys #funny #willdotcom #skit #meme",
-        "channel": "Willdotcom",
-        "channelId": "UCIRN6I5OY4Sfa4qajb9Nuew",
-        "published": "2026-12-05T22:07:10Z",
-        "views": 3710061,
-        "likes": 114340,
-        "comments": 1164,
-        "thumb": "https://i.ytimg.com/vi/my_iOMNa2vs/mqdefault.jpg"
       },
       {
         "id": "W_S-yLH95Pw",
@@ -822,8 +693,8 @@
         "channel": "SunilGG",
         "channelId": "UC-nTXr4_cKWGih1M-Enak0A",
         "published": "2026-12-17T07:32:09Z",
-        "views": 3701637,
-        "likes": 3324,
+        "views": 3699039,
+        "likes": 3321,
         "comments": 0,
         "thumb": "https://i.ytimg.com/vi/W_S-yLH95Pw/mqdefault.jpg"
       },
@@ -833,9 +704,9 @@
         "channel": "Jazzghost",
         "channelId": "UCIXguhHCl8eDTkXpEuiGPUA",
         "published": "2026-12-11T15:00:22Z",
-        "views": 3624849,
-        "likes": 91048,
-        "comments": 6359,
+        "views": 3663770,
+        "likes": 91631,
+        "comments": 6367,
         "thumb": "https://i.ytimg.com/vi/UMCQEoY4N5M/mqdefault.jpg"
       },
       {
@@ -844,9 +715,9 @@
         "channel": "RaHul iS liT",
         "channelId": "UCSgkg1FWPfL7blqg0Juw6Dw",
         "published": "2026-12-12T09:05:39Z",
-        "views": 3487330,
-        "likes": 10051,
-        "comments": 181,
+        "views": 3649661,
+        "likes": 10382,
+        "comments": 182,
         "thumb": "https://i.ytimg.com/vi/kKlIdSrdsOc/mqdefault.jpg"
       },
       {
@@ -855,21 +726,21 @@
         "channel": "Honeysito English",
         "channelId": "UCodfFzv7WsrCqou2N4iwVzg",
         "published": "2026-12-12T18:00:17Z",
-        "views": 3473388,
-        "likes": 57494,
-        "comments": 637,
+        "views": 3549099,
+        "likes": 58572,
+        "comments": 645,
         "thumb": "https://i.ytimg.com/vi/cAlQMiHrXPU/mqdefault.jpg"
       },
       {
-        "id": "P9AzYG-Ox2M",
-        "title": "Gilla VR (Pulled My Own Cheese)",
-        "channel": "XslappityVids",
-        "channelId": "UCN30U-NtJcojvS183jf8zLw",
-        "published": "2026-12-10T19:26:59Z",
-        "views": 3354506,
-        "likes": 31561,
-        "comments": 2611,
-        "thumb": "https://i.ytimg.com/vi/P9AzYG-Ox2M/mqdefault.jpg"
+        "id": "Pk2XOaGi_5A",
+        "title": "EXPERIMENT 007 Tormentor x The Boiled One. Which one looks more cursed?",
+        "channel": "Gam3rGifts3D",
+        "channelId": "UCHW9t919yMKFFN8pBBvg-Tg",
+        "published": "2026-12-12T15:40:02Z",
+        "views": 3526634,
+        "likes": 9842,
+        "comments": 60,
+        "thumb": "https://i.ytimg.com/vi/Pk2XOaGi_5A/mqdefault.jpg"
       },
       {
         "id": "TbpZm7cMYL0",
@@ -877,9 +748,9 @@
         "channel": "Foltyn",
         "channelId": "UCRkuUgtDAL4XSU5jB40J_wA",
         "published": "2026-12-10T09:44:01Z",
-        "views": 3131090,
-        "likes": 24364,
-        "comments": 3326,
+        "views": 3244367,
+        "likes": 25236,
+        "comments": 3378,
         "thumb": "https://i.ytimg.com/vi/TbpZm7cMYL0/mqdefault.jpg"
       },
       {
@@ -888,32 +759,21 @@
         "channel": "MiawAug",
         "channelId": "UC3J4Q1grz46bdJ7NJLd4DGw",
         "published": "2026-12-09T10:30:04Z",
-        "views": 3096829,
-        "likes": 26137,
-        "comments": 1617,
+        "views": 3216671,
+        "likes": 26767,
+        "comments": 1652,
         "thumb": "https://i.ytimg.com/vi/sL1-ZXjlefw/mqdefault.jpg"
       },
       {
-        "id": "d9zfwbMY_ek",
-        "title": "How GothamChess vs Chess LARPERS would go: #gothamchess #horror",
-        "channel": "TomatoPotato",
-        "channelId": "UC9BZbpprOicJpoST42Tzc5A",
-        "published": "2026-12-11T03:00:11Z",
-        "views": 3010858,
-        "likes": 103851,
-        "comments": 2975,
-        "thumb": "https://i.ytimg.com/vi/d9zfwbMY_ek/mqdefault.jpg"
-      },
-      {
-        "id": "m9nDh7qgirU",
-        "title": "LIVE: The Classroom Horror Game 😱 | Can We Escape? #shorts #horror #theclassrooms",
-        "channel": "SunilGG",
-        "channelId": "UC-nTXr4_cKWGih1M-Enak0A",
-        "published": "2026-12-16T14:12:57Z",
-        "views": 2933955,
-        "likes": 3075,
-        "comments": 0,
-        "thumb": "https://i.ytimg.com/vi/m9nDh7qgirU/mqdefault.jpg"
+        "id": "FLTC-1H9JJQ",
+        "title": "SCARY! Two Families, One Cursed House | Hellcome Home | Full Movie | Dennis Trillo, Beauty Gonzales",
+        "channel": "iWant",
+        "channelId": "UCBShlKe5s0Z04tDm4-gXDeg",
+        "published": "2026-12-07T10:00:09Z",
+        "views": 2951269,
+        "likes": 7388,
+        "comments": 154,
+        "thumb": "https://i.ytimg.com/vi/FLTC-1H9JJQ/mqdefault.jpg"
       },
       {
         "id": "zHOZHzaqems",
@@ -921,21 +781,21 @@
         "channel": "Total Gaming",
         "channelId": "UC5c9VlYTSvBSCaoMu_GI6gQ",
         "published": "2026-12-08T04:00:18Z",
-        "views": 2906505,
-        "likes": 75343,
-        "comments": 3065,
+        "views": 2938132,
+        "likes": 75788,
+        "comments": 3073,
         "thumb": "https://i.ytimg.com/vi/zHOZHzaqems/mqdefault.jpg"
       },
       {
-        "id": "KamLmU6WjdE",
-        "title": "Trip To Kuldara Village With Reo | Most Haunted Village Of India😰 | Anant Rastogi ",
-        "channel": "Anant Rastogi",
-        "channelId": "UCOrE-2VgEOJ9LTNLYu5LeEw",
-        "published": "2026-12-11T06:08:38Z",
-        "views": 2799798,
-        "likes": 20631,
-        "comments": 1240,
-        "thumb": "https://i.ytimg.com/vi/KamLmU6WjdE/mqdefault.jpg"
+        "id": "m9nDh7qgirU",
+        "title": "LIVE: The Classroom Horror Game 😱 | Can We Escape? #shorts #horror #theclassrooms",
+        "channel": "SunilGG",
+        "channelId": "UC-nTXr4_cKWGih1M-Enak0A",
+        "published": "2026-12-16T14:12:57Z",
+        "views": 2934055,
+        "likes": 3074,
+        "comments": 0,
+        "thumb": "https://i.ytimg.com/vi/m9nDh7qgirU/mqdefault.jpg"
       },
       {
         "id": "0o9xzr2a5wU",
@@ -943,1268 +803,725 @@
         "channel": "Windah Basudara",
         "channelId": "UCoIiiHof6BJ85PLuLkuxuhw",
         "published": "2026-12-11T15:19:21Z",
-        "views": 2798644,
-        "likes": 29626,
-        "comments": 1427,
+        "views": 2893192,
+        "likes": 30365,
+        "comments": 1466,
         "thumb": "https://i.ytimg.com/vi/0o9xzr2a5wU/mqdefault.jpg"
+      },
+      {
+        "id": "UWC13ATn72g",
+        "title": "Sheru Bhai Life Simulator Gameplay",
+        "channel": "Sokher Gamer",
+        "channelId": "UC7iLnwfWTSxpw2uC_2xLHcg",
+        "published": "2026-12-13T04:31:32Z",
+        "views": 2857745,
+        "likes": 19351,
+        "comments": 2466,
+        "thumb": "https://i.ytimg.com/vi/UWC13ATn72g/mqdefault.jpg"
+      },
+      {
+        "id": "UliP0RhWQtc",
+        "title": "LIVE: The Classroom Horror Game 😱 | Can We Escape? #shorts #horror #theclassrooms",
+        "channel": "SunilGG",
+        "channelId": "UC-nTXr4_cKWGih1M-Enak0A",
+        "published": "2026-12-17T15:50:19Z",
+        "views": 2794104,
+        "likes": 3162,
+        "comments": 0,
+        "thumb": "https://i.ytimg.com/vi/UliP0RhWQtc/mqdefault.jpg"
+      },
+      {
+        "id": "50phPMauEBU",
+        "title": "human tic tac toe is NOT for the weak😭#gilla #vr #horror #funny #shorts",
+        "channel": "ultras",
+        "channelId": "UCN2oW31QIIQrkMM2-_EVBkg",
+        "published": "2026-12-13T21:36:27Z",
+        "views": 2673930,
+        "likes": 19903,
+        "comments": 448,
+        "thumb": "https://i.ytimg.com/vi/50phPMauEBU/mqdefault.jpg"
+      },
+      {
+        "id": "z8f_vb_C72I",
+        "title": "BioShock Remake - Official Reveal Trailer | The Game Awards 2026",
+        "channel": "IGN",
+        "channelId": "UCKy1dAqELo0zrOtPkf0eTMw",
+        "published": "2026-12-11T01:25:47Z",
+        "views": 2596535,
+        "likes": 37864,
+        "comments": 3235,
+        "thumb": "https://i.ytimg.com/vi/z8f_vb_C72I/mqdefault.jpg"
+      },
+      {
+        "id": "VkqRvtt_RzA",
+        "title": "BioShock Memento Mori - Official Reveal Trailer | The Game Awards 2026",
+        "channel": "IGN",
+        "channelId": "UCKy1dAqELo0zrOtPkf0eTMw",
+        "published": "2026-12-11T01:19:24Z",
+        "views": 2481549,
+        "likes": 37901,
+        "comments": 2120,
+        "thumb": "https://i.ytimg.com/vi/VkqRvtt_RzA/mqdefault.jpg"
+      },
+      {
+        "id": "CxjmGdyDafw",
+        "title": "The Classrooms Live || Horror Gameplay #shortslive #shortsfeed #ishowspeed  #short #horrorr",
+        "channel": "SFG GAMING YT",
+        "channelId": "UCdun9m9bX-NODZwy29J_lLA",
+        "published": "2026-12-16T18:22:40Z",
+        "views": 2307236,
+        "likes": 0,
+        "comments": 1,
+        "thumb": "https://i.ytimg.com/vi/CxjmGdyDafw/mqdefault.jpg"
+      },
+      {
+        "id": "wZsatRVY7Sk",
+        "title": "AKU MENGINAP DI APARTEMENT KOREA BERHANTU.... Goshiwon | 고시원",
+        "channel": "Windah Basudara",
+        "channelId": "UCoIiiHof6BJ85PLuLkuxuhw",
+        "published": "2026-12-09T15:18:04Z",
+        "views": 2216183,
+        "likes": 27642,
+        "comments": 1172,
+        "thumb": "https://i.ytimg.com/vi/wZsatRVY7Sk/mqdefault.jpg"
       }
     ],
     "lookbackDays": 14
   },
   "itch": [
     {
-      "id": "2770217",
-      "name": "Skittering Pines",
-      "url": "https://lunid.itch.io/skitteringpines",
-      "author": "lunid",
-      "blurb": "a cozy horror game with a ghost hunting moth!",
+      "id": "5682139",
+      "name": "Hollow Silence",
+      "url": "https://rainzakov.itch.io/hollow-silence",
+      "author": "Rainzakov",
+      "blurb": "",
       "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzM0MjMzMjQ1LnBuZw==/315x250%23c/iLtkGJ.png",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQyMDA0LmpwZWc=/315x250%23c/wkjxI3.jpeg",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5683137",
+      "name": "Hypnagogia Phase: ZER0",
+      "url": "https://m3lat0nin.itch.io/hypnagogia-phase-zer0",
+      "author": "M3lat0nin",
+      "blurb": "How sure are you that you're this isn't a dream?",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ2ODEzLnBuZw==/315x250%23c/86LuVc.png",
       "platforms": [
         "web"
       ],
       "feeds": [
-        "popular"
+        "newest"
       ],
       "isNew": true,
       "covered": null,
-      "feedScore": 2,
-      "score": 13
+      "feedScore": 0,
+      "score": 3
     },
     {
-      "id": "4600581",
-      "name": "Empty Box:空盒子",
-      "url": "https://mimu2026.itch.io/empty-box",
-      "author": "MIMU製作組",
-      "blurb": "...HE SEES YOU?",
+      "id": "5683508",
+      "name": "Granny: Extra Difficulties",
+      "url": "https://asafxd.itch.io/granny-extra-difficulties",
+      "author": "Asafxd",
+      "blurb": "An unofficial fan mod with 12 difficulties, fixed 60 FPS, and faster crouch movement.",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzUwOTQzLmpwZw==/315x250%23c/Pe2oDs.jpg",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5683002",
+      "name": "Krampus: One Too Many",
+      "url": "https://carma690.itch.io/krampus",
+      "author": "carma690",
+      "blurb": "Alpine folk horror. You are the Krampus – and one child too many walks among you.",
       "price": "$2.99",
-      "thumb": "https://img.itch.zone/aW1nLzI3NTYyOTczLnBuZw==/315x250%23c/ejTCgn.png",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzUwNzcxLnBuZw==/315x250%23c/raoYSZ.png",
       "platforms": [],
       "feeds": [
-        "popular"
+        "newest"
       ],
       "isNew": true,
       "covered": null,
-      "feedScore": 2,
-      "score": 13
+      "feedScore": 0,
+      "score": 3
     },
     {
-      "id": "5612307",
-      "name": "He Wasn't In The Code",
-      "url": "https://lyddd.itch.io/he-wasnt-in-the-code",
-      "author": "lyd",
-      "blurb": "He was never part of the game, he wasn't in the code.",
+      "id": "5683671",
+      "name": "Geese Game",
+      "url": "https://monkeee2214.itch.io/geese-game",
+      "author": "Monkeee",
+      "blurb": "",
       "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzMzODk2MDM5LmpwZWc=/315x250%23c/Zg6LCd.jpeg",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzUwODMyLnBuZw==/315x250%23c/3EfZPT.png",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5683417",
+      "name": "She Still Glows",
+      "url": "https://rinkom.itch.io/she-still-glows",
+      "author": "rinkom",
+      "blurb": "Just another gneric survival horror game.",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ5MDg3LnBuZw==/315x250%23c/%2BD84ah.png",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5683537",
+      "name": "THE QUITE DOSE",
+      "url": "https://technobob-dev.itch.io/the-quite-dose",
+      "author": "TechnoBOB_DEV",
+      "blurb": "drugs are bad",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzUwNDAxLnBuZw==/315x250%23c/mR%2BbYI.png",
       "platforms": [
         "web"
       ],
       "feeds": [
-        "popular"
+        "newest"
       ],
       "isNew": true,
       "covered": null,
-      "feedScore": 2,
-      "score": 13
+      "feedScore": 0,
+      "score": 3
     },
     {
-      "id": "2313708",
-      "name": "Lost in Limbo [EARLY ACCESS]",
-      "url": "https://ravenstar-games.itch.io/lost-in-limbo",
-      "author": "Ravenstar Games",
-      "blurb": "Will love be the key to your freedom, or the first chapter of your downfall?",
-      "price": "$8.62",
-      "thumb": "https://img.itch.zone/aW1nLzMzNzU4ODUwLnBuZw==/315x250%23c/zMhHSy.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "4520809",
-      "name": "Forbidden Solitaire",
-      "url": "https://nightsignalentertainment.itch.io/forbidden-solitaire",
-      "author": "Night Signal Entertainment",
-      "blurb": "A card-slashing horror game about unearthing the contents of a cryptic 1995 CD-ROM that should have never existed.",
-      "price": "$11.19",
-      "thumb": "https://img.itch.zone/aW1nLzI2OTQ2NTkyLnBuZw==/315x250%23c/UhZffF.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "310515",
-      "name": "Night of the Nun... aka Nun Massacre",
-      "url": "https://puppetcombo.itch.io/nun-massacre",
-      "author": "Puppet Combo",
-      "blurb": "Say your PRAYERS!...  a VHS era, low poly slasher (ps1 style survival horror)",
-      "price": "$3.96",
-      "thumb": "https://img.itch.zone/aW1nLzE1NTkzMzguZ2lm/315x250%23c/WYJC7%2B.gif",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "3367389",
-      "name": "Knee Deep! [DEMO]",
-      "url": "https://comfortkuma.itch.io/knee-deep",
-      "author": "Comfort Kuma Studios",
-      "blurb": "Three yanderes are better than one",
+      "id": "5683497",
+      "name": "The 20th Code",
+      "url": "https://biscutcheesestudios.itch.io/the-20th-code",
+      "author": "Biscutcheesestudios",
+      "blurb": "",
       "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzI3MzM5MDk2LnBuZw==/315x250%23c/%2F26AU1.png",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ5Nzg1LnBuZw==/315x250%23c/pl4KcJ.png",
       "platforms": [],
       "feeds": [
-        "popular"
+        "newest"
       ],
       "isNew": true,
       "covered": null,
-      "feedScore": 2,
-      "score": 13
+      "feedScore": 0,
+      "score": 3
     },
     {
-      "id": "4055543",
-      "name": "Obsession",
-      "url": "https://selyk-alien.itch.io/obsession",
-      "author": "Selyk",
-      "blurb": "Obsession is a visual novel or dating sim where you will make some Creepypastas fall in love with you",
+      "id": "5683282",
+      "name": "Deadly Curious",
+      "url": "https://deadlycurious.itch.io/deadly-curious",
+      "author": "deadlycurious",
+      "blurb": "Morbid history trivia. In Sudden Death, one wrong answer ends your run.",
       "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzI4OTQ1MDY5LmpwZw==/315x250%23c/7hxD2D.jpg",
-      "platforms": [],
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ4NDgyLnBuZw==/315x250%23c/e7mZdY.png",
+      "platforms": [
+        "web"
+      ],
       "feeds": [
-        "popular"
+        "newest"
       ],
       "isNew": true,
       "covered": null,
-      "feedScore": 2,
-      "score": 13
+      "feedScore": 0,
+      "score": 3
     },
     {
-      "id": "2209445",
-      "name": "CHORDOSIS",
-      "url": "https://adamdubigames.itch.io/chordosis",
-      "author": "AdamDubiGames",
-      "blurb": "Cosmic Horror About Alien Abductions",
-      "price": "$4.99",
-      "thumb": "https://img.itch.zone/aW1nLzEzMTI0ODk3LnBuZw==/315x250%23c/qym%2BW7.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "3953166",
-      "name": "JACKKNIFE",
-      "url": "https://llonelly.itch.io/jackknife",
-      "author": "llonelly",
-      "blurb": "Butch trucker takes you for a ride",
+      "id": "5682782",
+      "name": "The Ashcombe Key",
+      "url": "https://dombaker.itch.io/the-ashcombe-key",
+      "author": "DomBaker",
+      "blurb": "Find the keys uncover the dark secret",
       "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzIzNTY3MTI4LnBuZw==/315x250%23c/yUIh1J.png",
-      "platforms": [],
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ3NDExLnBuZw==/315x250%23c/B5g%2Fa3.png",
+      "platforms": [
+        "web"
+      ],
       "feeds": [
-        "popular"
+        "newest"
       ],
       "isNew": true,
       "covered": null,
-      "feedScore": 2,
-      "score": 13
+      "feedScore": 0,
+      "score": 3
     },
     {
-      "id": "5422594",
-      "name": "12 Days of Madvent",
-      "url": "https://hauntedps1.itch.io/madvent6",
-      "author": "The Haunted PS1",
-      "blurb": "The Haunted PS1's advent calendar of horror games.",
+      "id": "5683136",
+      "name": "WOODHOUSE MASSACRE: CHRISTMAS SPECIAL",
+      "url": "https://swiss-gaming-yt.itch.io/woodhouse-massacre-christmas-special",
+      "author": "Swiss Gaming YT",
+      "blurb": "This year, Santa wants you dead.",
       "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzMzNzc3OTYxLmdpZg==/315x250%23c/3nD4OB.gif",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ4NzA3LmpwZw==/315x250%23c/zXmYIJ.jpg",
       "platforms": [],
       "feeds": [
-        "popular"
+        "newest"
       ],
       "isNew": true,
       "covered": null,
-      "feedScore": 2,
-      "score": 13
+      "feedScore": 0,
+      "score": 3
     },
     {
-      "id": "2894850",
-      "name": "My Sweet! Housemate",
-      "url": "https://sourmiiiilk.itch.io/my-sweet-housemate",
-      "author": "sourmilk",
-      "blurb": "A horror comedy about cannibalism",
+      "id": "5667705",
+      "name": "Don't Look",
+      "url": "https://abdu6745.itch.io/dont-look",
+      "author": "abdu6745",
+      "blurb": "A snowbound story horror. Whatever happens, don't look at its face.",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MjYyMjc5LnBuZw==/315x250%23c/YdUEjf.png",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5682710",
+      "name": "The Last Signal",
+      "url": "https://parhelion-studio.itch.io/the-last-signal",
+      "author": "Parhelion Studio",
+      "blurb": "Asymmetric 3v1 sci-fi survival horror aboard a doomed deep-space vessel.",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ0NTc2LnBuZw==/315x250%23c/0ZgRlx.png",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5683288",
+      "name": "UNFAMILIAR",
+      "url": "https://artista12361.itch.io/unfamiliar",
+      "author": "artista12361",
+      "blurb": "",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ3NDg4LmdpZg==/315x250%23c/V8SrRP.gif",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5591212",
+      "name": "El Poble 3D",
+      "url": "https://alexiscd-sudo.itch.io/el-poble-3d",
+      "author": "AlexisCD-sudo",
+      "blurb": "Explora de nit un poble tancat i abandonat amb només una llanterna.",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ4Mzg3LnBuZw==/315x250%23c/cyRJym.png",
+      "platforms": [
+        "web"
+      ],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5683183",
+      "name": "Leventin Okulu",
+      "url": "https://essekedit.itch.io/leventin-okulu",
+      "author": "Essek",
+      "blurb": "Leventin Okulu",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ3NjYxLnBuZw==/315x250%23c/AGitjW.png",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5659100",
+      "name": "RUDOLF'S DECEASE",
+      "url": "https://stig6.itch.io/rudolfs-decease",
+      "author": "Stig6",
+      "blurb": "Find the bells, reach the sleigh. He follows.",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MTk3NjM5LnBuZw==/315x250%23c/qU%2B64S.png",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5683148",
+      "name": "REDSTAIN: Facility 09",
+      "url": "https://madg0.itch.io/redstain-facility-09",
+      "author": "Madg0",
+      "blurb": "High-intensity UE5 parkour movement horror. Wall-run, slide under blast shutters, and outrun Specimen-09!",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ3NTk1LnBuZw==/315x250%23c/AMAvtt.png",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5683170",
+      "name": "До утра — Until Morning",
+      "url": "https://adzusagawas.itch.io/do-utra-until-morning",
+      "author": "adzusagawas",
+      "blurb": "Ночная смена на заправке «Север». Доживите до утра.",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ3OTU3LnBuZw==/315x250%23c/TEqOg%2F.png",
+      "platforms": [
+        "web"
+      ],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5683057",
+      "name": "ещё один день sken",
+      "url": "https://musn15391-png.itch.io/sken",
+      "author": "musn15391-png",
+      "blurb": "",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ2MzM4LmpwZWc=/315x250%23c/bF8Zto.jpeg",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5682936",
+      "name": "SIOKIM 燒金 Demo 試玩版 — Taiwanese Folk Horror",
+      "url": "https://hushlampgames.itch.io/siokim-demo",
+      "author": "Hushlamp Games",
+      "blurb": "FREE DEMO: the Prologue and Tape One of a first-person folk horror game set at a wake in an old Taiwanese house.",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ3NTY3LmpwZw==/315x250%23c/aQjDJr.jpg",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5682910",
+      "name": "trash runners og",
+      "url": "https://lottabtle.itch.io/trash-runners-og",
+      "author": "lottabtle",
+      "blurb": "",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ3MTY3LnBuZw==/315x250%23c/AZu9Wg.png",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5682693",
+      "name": "Ghost Heist",
+      "url": "https://high-taper-fade.itch.io/ghost-heist",
+      "author": "High Taper Fade",
+      "blurb": "Run away from pac-men as a ghost",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ0OTQ1LnBuZw==/315x250%23c/m6To73.png",
+      "platforms": [
+        "web"
+      ],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5682911",
+      "name": "The Unseen Side",
+      "url": "https://gravebot-relaxprime.itch.io/the-unseen-side",
+      "author": "GraveBot Relaxprime",
+      "blurb": "A first-person PS1-style psychological horror story. Act 1 demo.",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ2MTA2LnBuZw==/315x250%23c/KhnZYK.png",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5682470",
+      "name": "St. Jude Ward: Protocol Nine (Demo)",
+      "url": "https://zero-asset-studio.itch.io/st-jude-ward-demo",
+      "author": "Zero Asset Studio",
+      "blurb": "A short first-person survival horror demo built from scratch on a custom C++17 / OpenGL 4.5 engine",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ1Njg1LnBuZw==/315x250%23c/2x0Q7r.png",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5682394",
+      "name": "Mochi",
+      "url": "https://yllan-28978.itch.io/mochi",
+      "author": "Yllan_28978",
+      "blurb": "Care for Mochi, a little creature who lives on a floating island in the sky.",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ0MDIzLnBuZw==/315x250%23c/yHUCl%2F.png",
+      "platforms": [
+        "web"
+      ],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5682092",
+      "name": "Deep Waters",
+      "url": "https://andreumirosabate.itch.io/deep-waters",
+      "author": "AndreuMiroSabate",
+      "blurb": "Navigate your ship toward a remote island, solve puzzles on board, and keep an eye out for anomalies along the way.",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQxOTkwLnBuZw==/315x250%23c/TsEWvr.png",
+      "platforms": [
+        "web"
+      ],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5675573",
+      "name": "Still Captured",
+      "url": "https://reosen.itch.io/still-captured",
+      "author": "reosen",
+      "blurb": "",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzAwMzc1LnBuZw==/315x250%23c/hYzD09.png",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5682598",
+      "name": "NIGHT SHIFT: THE LAST SHOP",
+      "url": "https://pixelwerk-studio.itch.io/night-shift-the-last-shop",
+      "author": "Pixelwerk Studio",
+      "blurb": "Seven nights. One last gas station. Nine rules you must not break.",
       "price": "$2.99",
-      "thumb": "https://img.itch.zone/aW1nLzE5MzU0MjE3LnBuZw==/315x250%23c/9kuHwt.png",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ0NDkxLnBuZw==/315x250%23c/s39Fvz.png",
       "platforms": [],
       "feeds": [
-        "popular"
+        "newest"
       ],
       "isNew": true,
       "covered": null,
-      "feedScore": 2,
-      "score": 13
+      "feedScore": 0,
+      "score": 3
     },
     {
-      "id": "5519152",
-      "name": "Potion Hut",
-      "url": "https://uberyeet.itch.io/potion-hut",
-      "author": "uberyeet",
-      "blurb": "Gather ingredients, brew potions, fulfill orders, and survive the chaos of running a witch's business.",
-      "price": "$0",
-      "thumb": "https://img.itch.zone/aW1nLzMzNzQ1NDk5LnBuZw==/315x250%23c/OgkfyN.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "2950451",
-      "name": "Bloody Painter Dating Sim",
-      "url": "https://delucat.itch.io/bloody-painter-dating-sim",
-      "author": "DeluCat Productions",
-      "blurb": "An official romantic horror visual novel game created to celebrate the 10th anniversary of  Bloody Painter.",
+      "id": "5682887",
+      "name": "Night Shift",
+      "url": "https://boseit.itch.io/night-shift",
+      "author": "Boseit Games",
+      "blurb": "A first-person psychological horror game. Work seven night shifts alone at a gas-station store.",
       "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzE3NjU4MjE1LmpwZw==/315x250%23c/aoX%2BV7.jpg",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ2MDA5LmpwZw==/315x250%23c/zKgqBW.jpg",
       "platforms": [],
       "feeds": [
-        "popular"
+        "newest"
       ],
       "isNew": true,
       "covered": null,
-      "feedScore": 2,
-      "score": 13
+      "feedScore": 0,
+      "score": 3
     },
     {
-      "id": "4354582",
-      "name": "OVERD0SE",
-      "url": "https://mookichuu.itch.io/overdose",
-      "author": "Mooki !!",
-      "blurb": "Side effects may vary.",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzMwNDk4NTYzLmdpZg==/315x250%23c/Yi2wkS.gif",
-      "platforms": [
-        "web"
-      ],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "1785163",
-      "name": "Where Winter Crows Go",
-      "url": "https://prikarin.itch.io/where-winter-crows-go",
-      "author": "prikarin",
-      "blurb": "Would you risk living together with a stranger in an isolated cabin to avoid the freezing cold?",
-      "price": "$2",
-      "thumb": "https://img.itch.zone/aW1nLzEzNzkwNTM2LnBuZw==/315x250%23c/a3UnLy.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "3207047",
-      "name": "Witch’s Bound",
-      "url": "https://purple-sugar.itch.io/witchs-bound",
-      "author": "Purple Sugar",
-      "blurb": "",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzMxNTk0NzQ1LmpwZw==/315x250%23c/70lewF.jpg",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "4961715",
-      "name": "Remember",
-      "url": "https://xlaucifer.itch.io/remember",
-      "author": "Laucifer",
-      "blurb": "Has acabado en un bosque y no sabes por qué.",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzI5NzE2MzMzLmdpZg==/315x250%23c/yKO9yn.gif",
-      "platforms": [
-        "web"
-      ],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "3183612",
-      "name": "Lacey's Flash Games",
-      "url": "https://laceysflashgames.itch.io/laceys-flash-games",
-      "author": "Lacey's Flashgames - Dev team",
-      "blurb": "Wake up, it's time to play!",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzIwMDUzMzIyLnBuZw==/315x250%23c/8Xf4YA.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "107077",
-      "name": "Power Drill Massacre (Early Access)",
-      "url": "https://puppetcombo.itch.io/pdm",
-      "author": "Puppet Combo",
-      "blurb": "A DRILLING good time!...  a VHS era, low poly slasher (ps1 style survival horror)",
-      "price": "$2.36",
-      "thumb": "https://img.itch.zone/aW1hZ2UvMTA3MDc3LzkwODUxMy5naWY=/315x250%23c/mII21O.gif",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "3609548",
-      "name": "COBB CAN MOVE",
-      "url": "https://abho.itch.io/cobb-can-move",
-      "author": "abho",
-      "blurb": "A horror game where the rules change.",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzI0Mzg3MTg2LnBuZw==/315x250%23c/PYrFOd.png",
-      "platforms": [
-        "web"
-      ],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "1607077",
-      "name": "Trapped with Jester",
-      "url": "https://ant-san.itch.io/jester",
-      "author": "Anta",
-      "blurb": "You wake up in a carriage with an annoying stranger...",
-      "price": "On sale",
-      "thumb": "https://img.itch.zone/aW1nLzk2NDE4MDMuZ2lm/315x250%23c/oihcS8.gif",
-      "platforms": [
-        "web"
-      ],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "5079982",
-      "name": "LASt Missing",
-      "url": "https://akilargie.itch.io/last-missing",
-      "author": "akilargie",
-      "blurb": "A time-loop horror visual novel. One party, one mansion, twelve ways it can end.",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzMwNDEwMjMwLnBuZw==/315x250%23c/CSDNeu.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "2586179",
-      "name": "Chromatic Agape [New Demo]",
-      "url": "https://deniz-g-lerosi.itch.io/chromatic-agape",
-      "author": "Deniz G. Lerosi",
-      "blurb": "Even the purest love can be corrupted...",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzE1NTg0ODU4LnBuZw==/315x250%23c/HXGH%2Fs.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "3371961",
-      "name": "[DLC] Bloody Painter Dating Sim - Valentine",
-      "url": "https://delucat.itch.io/bloody-painter-dating-sim-dlc-valentines-day",
-      "author": "DeluCat Productions",
-      "blurb": "Special story continuation following Ending 4-4: \"Madman’s Home\" from Bloody Painter Dating Sim.",
+      "id": "5682679",
+      "name": "The Last Floor",
+      "url": "https://zaxtronic.itch.io/the-last-floor",
+      "author": "zaxtronic",
+      "blurb": "Co-op psychological horror for 1–8 players. Not everyone sees the same reality.",
       "price": "$1",
-      "thumb": "https://img.itch.zone/aW1nLzIwMTMzODgwLmpwZw==/315x250%23c/ptybNV.jpg",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ0Njg0LnBuZw==/315x250%23c/iNSHYL.png",
       "platforms": [],
       "feeds": [
-        "popular"
+        "newest"
       ],
       "isNew": true,
       "covered": null,
-      "feedScore": 2,
-      "score": 13
+      "feedScore": 0,
+      "score": 3
     },
     {
-      "id": "4439215",
-      "name": "Divine Possession - Season One",
-      "url": "https://jazzainab.itch.io/divine-possession",
-      "author": "jazzainab",
+      "id": "5682601",
+      "name": "DeepNest",
+      "url": "https://m0sumosu.itch.io/deepnest",
+      "author": "Mosu",
+      "blurb": "A game about studying and dissecting fish at the bottom of the sea",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ1MDY0LnBuZw==/315x250%23c/Zu8p3Z.png",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5648953",
+      "name": "Visitor Pass",
+      "url": "https://visitorpassgame.itch.io/visitor-pass",
+      "author": "VisitorPassGame",
+      "blurb": "Search an endless library for one book that tells the story of someone’s life.",
+      "price": "Free",
+      "thumb": "https://img.itch.zone/aW1nLzM0MTM1OTcyLmpwZw==/315x250%23c/Het8Dn.jpg",
+      "platforms": [],
+      "feeds": [
+        "newest"
+      ],
+      "isNew": true,
+      "covered": null,
+      "feedScore": 0,
+      "score": 3
+    },
+    {
+      "id": "5682766",
+      "name": "04/12",
+      "url": "https://qrostenpetel.itch.io/0412",
+      "author": "QrostenPetel",
       "blurb": "",
       "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzI5ODA1MjU1LnBuZw==/315x250%23c/lopnDl.png",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ1MjU0LnBuZw==/315x250%23c/E%2BfRy3.png",
       "platforms": [],
       "feeds": [
-        "popular"
+        "newest"
       ],
       "isNew": true,
       "covered": null,
-      "feedScore": 2,
-      "score": 13
+      "feedScore": 0,
+      "score": 3
     },
     {
-      "id": "1311397",
-      "name": "Magic Unfolding",
-      "url": "https://azeluth.itch.io/magic-unfolding",
-      "author": "Azeluth",
-      "blurb": "A cat finds an indescribable power called \"Magic Unfolding\". A surreal RPGmaker game",
+      "id": "5680827",
+      "name": "DEAD CAT DEAD EYES",
+      "url": "https://freshmarsh59.itch.io/dead-cat-dead-eyes",
+      "author": "FRESHMARSH59 STUDIO",
+      "blurb": "Swallow. Spit. Survive. — Avale. Recrache. Survis.",
       "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzE0NTkxNzY5LnBuZw==/315x250%23c/lW%2BAmc.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "3471730",
-      "name": "ROAM0120.exe",
-      "url": "https://nso9019.itch.io/roam",
-      "author": "NSO9019",
-      "blurb": "Roam around the basement",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzIwNzEzNzQwLnBuZw==/315x250%23c/QEfto2.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "2739944",
-      "name": "さいはて駅 ｜Saihate Station",
-      "url": "https://viv8k.itch.io/saihateeki",
-      "author": "びぶ / viv",
-      "blurb": "Exploration, horror, adventure, love-hate relationship",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzE2MzQ3MzAxLmpwZw==/315x250%23c/2WaXn9.jpg",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "3566955",
-      "name": "Watch the Road (DEMO)",
-      "url": "https://mirawakestudios.itch.io/watch-the-road",
-      "author": "mirawakestudios",
-      "blurb": "who did you just let into your truck?",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzMxMDAyMjMyLnBuZw==/315x250%23c/Ule5Hm.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "1212963",
-      "name": "Stillwater",
-      "url": "https://studioclump.itch.io/stillwater",
-      "author": "Studio Clump",
-      "blurb": "Private Investigator Hugo Laurent, gets reeled into a murky mystery entangled in lies, secrets, and a family curse.",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzcxMDA5MTIuZ2lm/315x250%23c/j9dbzE.gif",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "3993939",
-      "name": "Nightbound",
-      "url": "https://frengoestudios.itch.io/nightbound",
-      "author": "FrengoEstudios",
-      "blurb": "Cansado de tu vida como cajero, te acercas a un extraño al salir del trabajo... ¿Mala idea? VN yandere de terror",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzIzODE3OTgxLmdpZg==/315x250%23c/qH1U5u.gif",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "741629",
-      "name": "DEVIL'S LIMINAL",
-      "url": "https://heptad.itch.io/devils-liminal",
-      "author": "Studio Interlude",
-      "blurb": "A demon's pact, a final summer.",
-      "price": "$9.79",
-      "thumb": "https://img.itch.zone/aW1nLzI5NjkyNjgyLnBuZw==/315x250%23c/3fvUao.png",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQ1NjE5LnBuZw==/315x250%23c/wkpkXc.png",
       "platforms": [
         "web"
       ],
       "feeds": [
-        "popular"
+        "newest"
       ],
       "isNew": true,
       "covered": null,
-      "feedScore": 2,
-      "score": 13
+      "feedScore": 0,
+      "score": 3
     },
     {
-      "id": "978905",
-      "name": "Baldi's Basics Classic Remastered",
-      "url": "https://basically-games.itch.io/baldis-basics-classic-remastered",
-      "author": "Basically Games",
-      "blurb": "The ultimate version of Baldi's Basics Classic!",
+      "id": "5682281",
+      "name": "Lost and Found — Night One: The Suitcase in 204",
+      "url": "https://siriuszhang.itch.io/lost-and-found-room-204",
+      "author": "Sirius.Zhang",
+      "blurb": "A pixel-art horror game about moving one suitcase through a rain-soaked hotel.",
       "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzU1NjE4NTQucG5n/315x250%23c/qvYwvt.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "86848",
-      "name": "Hello Charlotte EP1: Junk Food, Gods and Teddy Bears",
-      "url": "https://etherane.itch.io/hello-charlotte-ep1",
-      "author": "etherane",
-      "blurb": "Hello, my Puppeteer.",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1hZ2UvODY4NDgvMTE1NTU1MC5naWY=/315x250%23c/ppH5lh.gif",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "4861944",
-      "name": "Butcher-Me-Not",
-      "url": "https://arrokoth486958.itch.io/butcher-me-not",
-      "author": "Arrokoth486958",
-      "blurb": "",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzI5MTU1MjgzLnBuZw==/315x250%23c/Onm02m.png",
+      "thumb": "https://img.itch.zone/aW1nLzM0MzQyNzQ1LnBuZw==/315x250%23c/%2FBh4zE.png",
       "platforms": [
         "web"
       ],
       "feeds": [
-        "popular"
+        "newest"
       ],
       "isNew": true,
       "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "3878327",
-      "name": "JOB HUNTING 9000 DELUHX",
-      "url": "https://axetrax1.itch.io/job-hunting-9000-deluhx",
-      "author": "axetrax1",
-      "blurb": "This overpowered OC come to life wants to date you?! Or worse????",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzI0NjE5NDA3LnBuZw==/315x250%23c/%2BvsUik.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "5502094",
-      "name": "MELISA",
-      "url": "https://redcap-games.itch.io/melisa",
-      "author": "Red Cap Games",
-      "blurb": "It's just a wax figure. Right? | Free Demo",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzM0MTQ2NjY3LnBuZw==/315x250%23c/IpGjZf.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "1934050",
-      "name": "It gets so lonely here",
-      "url": "https://ebihime.itch.io/lonely",
-      "author": "ebi-hime",
-      "blurb": "A yandere yuri visual novel with a fairytale theme. Can you escape from your mysterious pursuer?",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzExNzc5NTQ5LmpwZw==/315x250%23c/%2FOBpVF.jpg",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "5223481",
-      "name": "MY SWEET PETS[Demo]",
-      "url": "https://nonala.itch.io/my-sweet-pets-demo",
-      "author": "Nonala",
-      "blurb": "A mysterious package, an unusual pet, and a love story that’s anything but ordinary. ♡",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzMxMzA5OTU3LmpwZw==/315x250%23c/UrX8US.jpg",
-      "platforms": [
-        "web"
-      ],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "1455066",
-      "name": "JOHN DOE +",
-      "url": "https://mortisfox.itch.io/john-doe-plus",
-      "author": "Scopophobia Studios",
-      "blurb": "Remake of \"JOHN DOE\"",
-      "price": "$1",
-      "thumb": "https://img.itch.zone/aW1nLzg0OTU0NDQuZ2lm/315x250%23c/Kyh0xW.gif",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "2119837",
-      "name": "Fear Assessment",
-      "url": "https://alexander-wiseman.itch.io/fear-assessment",
-      "author": "ALEXANDER",
-      "blurb": "Take an assessment for fear-based torture methods",
-      "price": "$0",
-      "thumb": "https://img.itch.zone/aW1nLzIxMTk0MDU2LmdpZg==/315x250%23c/C%2BuC%2FL.gif",
-      "platforms": [
-        "web"
-      ],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "1111002",
-      "name": "Fears to Fathom - Home Alone",
-      "url": "https://rayll.itch.io/fears-to-fathom",
-      "author": "Rayll",
-      "blurb": "Unsettling Home Invasion Horror",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzY0MjA1NTcuZ2lm/315x250%23c/MuY%2Fxr.gif",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "4153481",
-      "name": "Arcticed",
-      "url": "https://pipalapeda.itch.io/arcticed",
-      "author": "Pipalapeda",
-      "blurb": "",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzI0NzY4Mzk2LnBuZw==/315x250%23c/e1a%2FvY.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "701061",
-      "name": "The Baby In Yellow",
-      "url": "https://teamterrible.itch.io/the-baby-in-yellow",
-      "author": "Team Terrible",
-      "blurb": "Who is in control?",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzExMTgxNTM4LnBuZw==/315x250%23c/zA8Mw4.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "3215399",
-      "name": "The Winter Wedding",
-      "url": "https://devilinlovegames.itch.io/the-winter-wedding",
-      "author": "devilinlovegames",
-      "blurb": "Can you survive your wedding? | A gothic horror romance VN",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzIxMjM0NjQ5LnBuZw==/315x250%23c/PABTql.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "3043529",
-      "name": "Love Angel Syndrome [NO SIGNALS UPDATE]",
-      "url": "https://frillysquiid.itch.io/loveangelsyndrome",
-      "author": "♡ ophelia ♡",
-      "blurb": "Ah… the binary… it's beautiful. You're beautiful.",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzI5MzE0MDUyLnBuZw==/315x250%23c/d99mR1.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "5138868",
-      "name": "GREYMEAT",
-      "url": "https://lev-filippov.itch.io/greymeat",
-      "author": "LEV FILIPPOV",
-      "blurb": "A first-person slasher where every body is cut, shot and sawn apart exactly where you hit it.",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzMwNzYxNzAxLnBuZw==/315x250%23c/gvoU7S.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "4853725",
-      "name": "The Cursed Box",
-      "url": "https://deby-studio.itch.io/the-cursed-box",
-      "author": "Deby's Studio",
-      "blurb": "A cursed box, a dangerous obsession, and choices that change everything.",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzMwNDU0ODk2LnBuZw==/315x250%23c/v6VjgZ.png",
-      "platforms": [
-        "web"
-      ],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "45616",
-      "name": "Pocket Mirror Classic (2016)",
-      "url": "https://astralshiftpro.itch.io/pocket-mirror-classic",
-      "author": "AstralShift",
-      "blurb": "Pocket Mirror Classic (2016) is a Horror game created in RPGMaker VX ACE!",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1hZ2UvNDU2MTYvMzU3ODQ3LnBuZw==/315x250%23c/r64rjR.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "5457384",
-      "name": "WelcomeHome: Once Upon a Time",
-      "url": "https://chang24.itch.io/welcomehome-once-upon-a-time",
-      "author": "CHANG",
-      "blurb": "Tựa game Otome lấy cảm hứng từ truyện cổ tích Nàng tiên cá.",
-      "price": "$1",
-      "thumb": "https://img.itch.zone/aW1nLzMyODkyNjk1LnBuZw==/315x250%23c/vrUIDV.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "3505591",
-      "name": "PAPERENTS",
-      "url": "https://hell0-dirtty-games.itch.io/paperents",
-      "author": "Hell0 Dirtty Games",
-      "blurb": "What's wrong with my parents?",
-      "price": "$0",
-      "thumb": "https://img.itch.zone/aW1nLzIwODk4NzIyLmpwZw==/315x250%23c/xCKbVX.jpg",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": true,
-      "covered": null,
-      "feedScore": 2,
-      "score": 13
-    },
-    {
-      "id": "106599",
-      "name": "Doki Doki Literature Club!",
-      "url": "https://teamsalvato.itch.io/ddlc",
-      "author": "Team Salvato",
-      "blurb": "Will you write the way into her heart?",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1hZ2UvMTA2NTk5LzU4NjAxMi5naWY=/315x250%23c/ZFe38m.gif",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "3631685",
-      "name": "The Freak Circus",
-      "url": "https://garula.itch.io/the-freak-circus",
-      "author": "Garula",
-      "blurb": "18+ Yandere",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzIxNjQxODI1LnBuZw==/315x250%23c/LC5bpl.png",
-      "platforms": [
-        "web"
-      ],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "1495405",
-      "name": "14 Days With You [DEMO]",
-      "url": "https://cutiesai.itch.io/14dayswithyou",
-      "author": "cutiesai",
-      "blurb": "He's always going to be with you...",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzIxNDc2NzkxLmdpZg==/315x250%23c/pe7%2Bih.gif",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "1635465",
-      "name": "\"Voices Of The Void\" Alpha",
-      "url": "https://mrdrnose.itch.io/votv",
-      "author": "mrdrnose",
-      "blurb": "Gather unknown signals from deep, silent space",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzI2NDI5NTgzLmpwZw==/315x250%23c/5lRRHP.jpg",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "1969893",
-      "name": "TOUCHSTARVED: A Dark Romance Visual Novel",
-      "url": "https://redspringstudio.itch.io/touchstarved",
-      "author": "Red Spring Studio",
-      "blurb": "Find a cure for your curse by entrusting your fate to 5 monstrous love interests",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzExNTk1Nzk5LmpwZw==/315x250%23c/M3tL3R.jpg",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "5033215",
-      "name": "Helping Your Boyfriend",
-      "url": "https://zieelane.itch.io/helping-your-boyfriend",
-      "author": "Zieelane",
-      "blurb": "Help your boyfriend fix his favorite toy♡",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzMwMTM1Mzc4LmdpZg==/315x250%23c/J3j0JQ.gif",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "2274960",
-      "name": "Online Obsession",
-      "url": "https://sourmiiiilk.itch.io/online-obsession",
-      "author": "sourmilk",
-      "blurb": "What could go wrong when you finally meet your online friend?",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzE5NjgyMjc4LnBuZw==/315x250%23c/mdp6SI.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "2343933",
-      "name": "Dead Plate",
-      "url": "https://racheldrawsthis.itch.io/dead-plate",
-      "author": "racheldrawsthis",
-      "blurb": "60s French restaurant tycoon themed rpg horror game about a waiter and a chef",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzEzOTExNTU0LnBuZw==/315x250%23c/9Xjwn6.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "3005038",
-      "name": "Prescription:LOVE",
-      "url": "https://livingslime.itch.io/prescriptionlove",
-      "author": "Livingslime",
-      "blurb": "You may see the doctor now... Forever ♡",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzE4Mjc4NzgyLnBuZw==/315x250%23c/nkA1x6.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "3221067",
-      "name": "Foxo's Fun Schoolhouse",
-      "url": "https://nicec00lkidd.itch.io/foxos-fun-schoolhouse",
-      "author": "Nicec00lkidd",
-      "blurb": "Explore. Collect. Survive.",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzM0MTE4NTU5LnBuZw==/315x250%23c/4ZvM0s.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "1711691",
-      "name": "Elevator Hitch",
-      "url": "https://racheldrawsthis.itch.io/elevator-hitch",
-      "author": "racheldrawsthis",
-      "blurb": "70s office elevator themed surreal horror/escape room visual novel",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzEwMTM5MjUxLnBuZw==/315x250%23c/tItICn.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "3480431",
-      "name": "Where Eternity Sleeps",
-      "url": "https://livingslime.itch.io/where-eternity-sleeps",
-      "author": "Livingslime",
-      "blurb": "Your quest has awakened what never sleeps.",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzIxMzIyOTk2LnBuZw==/315x250%23c/CVV4Oa.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "4159524",
-      "name": "You Make This House a Home.",
-      "url": "https://jul1xan-productions.itch.io/you-make-this-house-a-home",
-      "author": "JULIAN",
-      "blurb": "",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzI4NDM4MjQ3LnBuZw==/315x250%23c/2FeRYV.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "1644851",
-      "name": "Cold Front",
-      "url": "https://racheldrawsthis.itch.io/cold-front",
-      "author": "racheldrawsthis",
-      "blurb": "A short RPG horror/story game about unstable friendships and blizzards in july",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzk2ODczMTIucG5n/315x250%23c/in3D2N.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "974566",
-      "name": "Flesh, Blood, & Concrete",
-      "url": "https://waxwing0.itch.io/fbc",
-      "author": "io",
-      "blurb": "RPG Maker Horror/Apartment Building Exploration Simulator",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzcxMDUyNjUucG5n/315x250%23c/%2FSHfYQ.png",
-      "platforms": [
-        "web"
-      ],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "4154618",
-      "name": "Welcome, Dear Human [Demo]",
-      "url": "https://ronkad.itch.io/welcome-dear-human",
-      "author": "Ronkad",
-      "blurb": "Sleep Paralysis Romance VN",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzI1MzAzODc4LmdpZg==/315x250%23c/%2FMHyGf.gif",
-      "platforms": [
-        "web"
-      ],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "415035",
-      "name": "missed messages.",
-      "url": "https://zephyo.itch.io/missed-message",
-      "author": "angela he",
-      "blurb": "‘goth gf’s iPhone’ airdrops you - accept or decline? A love/horror story about life, death, & memes.",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzIxNTI3NTAuZ2lm/315x250%23c/JW5rGE.gif",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "4270919",
-      "name": "WAN2TALK?",
-      "url": "https://mirawakestudios.itch.io/wan2talk",
-      "author": "mirawakestudios",
-      "blurb": "as high above, so down below",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzI1NTU3MTA5LnBuZw==/315x250%23c/bKXc97.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "2421088",
-      "name": "last seen online",
-      "url": "https://qwook.itch.io/last-seen-online",
-      "author": "qwook",
-      "blurb": "Look through a stranger's computer. A horror puzzle game.",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzE5MjQ0NDc5LnBuZw==/315x250%23c/wtflM3.png",
-      "platforms": [
-        "web"
-      ],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
-    },
-    {
-      "id": "2800106",
-      "name": "Married in Red",
-      "url": "https://racheldrawsthis.itch.io/married-in-red",
-      "author": "racheldrawsthis",
-      "blurb": "A short RPG thriller-story game about visiting your old friend's wedding.",
-      "price": "Free",
-      "thumb": "https://img.itch.zone/aW1nLzE2NzE3MDc4LnBuZw==/315x250%23c/itNyZG.png",
-      "platforms": [],
-      "feeds": [
-        "popular"
-      ],
-      "isNew": false,
-      "covered": null,
-      "feedScore": 2,
-      "score": 10
+      "feedScore": 0,
+      "score": 3
     }
   ],
   "steam": {
@@ -2314,14 +1631,6 @@
         "reviews": ""
       },
       {
-        "appid": "5038440",
-        "name": "The Gentleman's Rise",
-        "url": "https://store.steampowered.com/app/5038440/The_Gentlemans_Rise/",
-        "released": "Dec 22, 2026",
-        "price": "",
-        "reviews": ""
-      },
-      {
         "appid": "5670970",
         "name": "Santa Ate My Friends: Christmas Together",
         "url": "https://store.steampowered.com/app/5670970/Santa_Ate_My_Friends_Christmas_Together/",
@@ -2330,10 +1639,10 @@
         "reviews": ""
       },
       {
-        "appid": "4212220",
-        "name": "How I Spent The Summer",
-        "url": "https://store.steampowered.com/app/4212220/How_I_Spent_The_Summer/",
-        "released": "Dec 23, 2026",
+        "appid": "5038440",
+        "name": "The Gentleman's Rise",
+        "url": "https://store.steampowered.com/app/5038440/The_Gentlemans_Rise/",
+        "released": "Dec 22, 2026",
         "price": "",
         "reviews": ""
       },
@@ -2346,10 +1655,10 @@
         "reviews": ""
       },
       {
-        "appid": "5436960",
-        "name": "K.O.T.L.O.V.K.A.: Rayon of Oblivion",
-        "url": "https://store.steampowered.com/app/5436960/KOTLOVKA_Rayon_of_Oblivion/",
-        "released": "Dec 24, 2026",
+        "appid": "4212220",
+        "name": "How I Spent The Summer",
+        "url": "https://store.steampowered.com/app/4212220/How_I_Spent_The_Summer/",
+        "released": "Dec 23, 2026",
         "price": "",
         "reviews": ""
       },
@@ -2362,9 +1671,9 @@
         "reviews": ""
       },
       {
-        "appid": "4786800",
-        "name": "No Return Address",
-        "url": "https://store.steampowered.com/app/4786800/No_Return_Address/",
+        "appid": "5436960",
+        "name": "K.O.T.L.O.V.K.A.: Rayon of Oblivion",
+        "url": "https://store.steampowered.com/app/5436960/KOTLOVKA_Rayon_of_Oblivion/",
         "released": "Dec 24, 2026",
         "price": "",
         "reviews": ""
@@ -2402,17 +1711,17 @@
         "reviews": ""
       },
       {
-        "appid": "5796660",
-        "name": "デス内見",
-        "url": "https://store.steampowered.com/app/5796660/デス内見/",
+        "appid": "4752680",
+        "name": "Osoroku",
+        "url": "https://store.steampowered.com/app/4752680/Osoroku/",
         "released": "Dec 25, 2026",
         "price": "",
         "reviews": ""
       },
       {
-        "appid": "4752680",
-        "name": "Osoroku",
-        "url": "https://store.steampowered.com/app/4752680/Osoroku/",
+        "appid": "5796660",
+        "name": "デス内見",
+        "url": "https://store.steampowered.com/app/5796660/デス内見/",
         "released": "Dec 25, 2026",
         "price": "",
         "reviews": ""
@@ -2528,6 +1837,14 @@
         "released": "Dec 29, 2026",
         "price": "",
         "reviews": ""
+      },
+      {
+        "appid": "5367450",
+        "name": "PRE-ECHO",
+        "url": "https://store.steampowered.com/app/5367450/PREECHO/",
+        "released": "Dec 29, 2026",
+        "price": "",
+        "reviews": ""
       }
     ],
     "newReleases": [
@@ -2537,7 +1854,7 @@
         "url": "https://store.steampowered.com/app/2406770/Bodycam/",
         "released": "Jun 7, 2024",
         "price": "$24.99",
-        "reviews": "Very Positive"
+        "reviews": "Mostly Positive"
       },
       {
         "appid": "2694490",
@@ -2545,6 +1862,14 @@
         "url": "https://store.steampowered.com/app/2694490/Path_of_Exile_2/",
         "released": "Dec 11, 2026",
         "price": "Free",
+        "reviews": "Mostly Positive"
+      },
+      {
+        "appid": "381210",
+        "name": "Dead by Daylight",
+        "url": "https://store.steampowered.com/app/381210/Dead_by_Daylight/",
+        "released": "Jun 14, 2016",
+        "price": "$7.99",
         "reviews": "Mostly Positive"
       },
       {
@@ -2556,19 +1881,19 @@
         "reviews": "Overwhelmingly Positive"
       },
       {
-        "appid": "381210",
-        "name": "Dead by Daylight",
-        "url": "https://store.steampowered.com/app/381210/Dead_by_Daylight/",
-        "released": "Jun 14, 2016",
-        "price": "$7.99",
-        "reviews": "Mostly Positive"
-      },
-      {
         "appid": "1144200",
         "name": "Ready or Not",
         "url": "https://store.steampowered.com/app/1144200/Ready_or_Not/",
         "released": "Dec 13, 2023",
         "price": "$19.99",
+        "reviews": "Mostly Positive"
+      },
+      {
+        "appid": "1361210",
+        "name": "Warhammer 40,000: Darktide",
+        "url": "https://store.steampowered.com/app/1361210/Warhammer_40000_Darktide/",
+        "released": "Nov 30, 2022",
+        "price": "$9.99",
         "reviews": "Mostly Positive"
       },
       {
@@ -2580,11 +1905,11 @@
         "reviews": "Overwhelmingly Positive"
       },
       {
-        "appid": "1361210",
-        "name": "Warhammer 40,000: Darktide",
-        "url": "https://store.steampowered.com/app/1361210/Warhammer_40000_Darktide/",
-        "released": "Nov 30, 2022",
-        "price": "$9.99",
+        "appid": "1172470",
+        "name": "Apex Legends™",
+        "url": "https://store.steampowered.com/app/1172470/Apex_Legends/",
+        "released": "Nov 4, 2020",
+        "price": "Free",
         "reviews": "Mostly Positive"
       },
       {
@@ -2620,12 +1945,12 @@
         "reviews": "Mostly Positive"
       },
       {
-        "appid": "2050650",
-        "name": "Resident Evil 4",
-        "url": "https://store.steampowered.com/app/2050650/Resident_Evil_4/",
-        "released": "Jan 24, 2019",
-        "price": "$9.99",
-        "reviews": "Overwhelmingly Positive"
+        "appid": "1962700",
+        "name": "Subnautica 2",
+        "url": "https://store.steampowered.com/app/1962700/Subnautica_2/",
+        "released": "May 14, 2026",
+        "price": "$29.99",
+        "reviews": "Very Positive"
       },
       {
         "appid": "1304930",
@@ -2636,12 +1961,12 @@
         "reviews": "Very Positive"
       },
       {
-        "appid": "1962700",
-        "name": "Subnautica 2",
-        "url": "https://store.steampowered.com/app/1962700/Subnautica_2/",
-        "released": "May 14, 2026",
-        "price": "$29.99",
-        "reviews": "Very Positive"
+        "appid": "2050650",
+        "name": "Resident Evil 4",
+        "url": "https://store.steampowered.com/app/2050650/Resident_Evil_4/",
+        "released": "Jan 24, 2019",
+        "price": "$9.99",
+        "reviews": "Overwhelmingly Positive"
       },
       {
         "appid": "668580",
@@ -2652,11 +1977,27 @@
         "reviews": "Mostly Positive"
       },
       {
+        "appid": "1326470",
+        "name": "Sons Of The Forest",
+        "url": "https://store.steampowered.com/app/1326470/Sons_Of_The_Forest/",
+        "released": "Feb 22, 2024",
+        "price": "$8.09",
+        "reviews": "Very Positive"
+      },
+      {
         "appid": "3008130",
         "name": "Dying Light: The Beast",
         "url": "https://store.steampowered.com/app/3008130/Dying_Light_The_Beast/",
         "released": "Sep 18, 2025",
         "price": "$26.99",
+        "reviews": "Very Positive"
+      },
+      {
+        "appid": "2584270",
+        "name": "Mortal Shell II",
+        "url": "https://store.steampowered.com/app/2584270/Mortal_Shell_II/",
+        "released": "Aug 20, 2026",
+        "price": "$34.99",
         "reviews": "Very Positive"
       },
       {
@@ -2676,12 +2017,12 @@
         "reviews": "Very Positive"
       },
       {
-        "appid": "1326470",
-        "name": "Sons Of The Forest",
-        "url": "https://store.steampowered.com/app/1326470/Sons_Of_The_Forest/",
-        "released": "Feb 22, 2024",
-        "price": "$8.09",
-        "reviews": "Very Positive"
+        "appid": "221100",
+        "name": "DayZ",
+        "url": "https://store.steampowered.com/app/221100/DayZ/",
+        "released": "Dec 13, 2018",
+        "price": "$22.49",
+        "reviews": "Mostly Positive"
       },
       {
         "appid": "250900",
@@ -2692,28 +2033,20 @@
         "reviews": "Overwhelmingly Positive"
       },
       {
-        "appid": "2584270",
-        "name": "Mortal Shell II",
-        "url": "https://store.steampowered.com/app/2584270/Mortal_Shell_II/",
-        "released": "Aug 20, 2026",
-        "price": "$34.99",
-        "reviews": "Very Positive"
-      },
-      {
-        "appid": "221100",
-        "name": "DayZ",
-        "url": "https://store.steampowered.com/app/221100/DayZ/",
-        "released": "Dec 13, 2018",
-        "price": "$22.49",
-        "reviews": "Mostly Positive"
-      },
-      {
         "appid": "376210",
         "name": "The Isle",
         "url": "https://store.steampowered.com/app/376210/The_Isle/",
         "released": "Dec 1, 2015",
         "price": "$13.39",
         "reviews": "Mostly Positive"
+      },
+      {
+        "appid": "1282100",
+        "name": "REMNANT II®",
+        "url": "https://store.steampowered.com/app/1282100/REMNANT_II/",
+        "released": "Jul 25, 2023",
+        "price": "$4.99",
+        "reviews": "Very Positive"
       },
       {
         "appid": "2124490",
@@ -2724,6 +2057,22 @@
         "reviews": "Very Positive"
       },
       {
+        "appid": "1888930",
+        "name": "The Last of Us™ Part I",
+        "url": "https://store.steampowered.com/app/1888930/The_Last_of_Us_Part_I/",
+        "released": "Mar 28, 2023",
+        "price": "$29.99",
+        "reviews": "Very Positive"
+      },
+      {
+        "appid": "3527290",
+        "name": "PEAK",
+        "url": "https://store.steampowered.com/app/3527290/PEAK/",
+        "released": "Jun 16, 2025",
+        "price": "$4.95",
+        "reviews": "Overwhelmingly Positive"
+      },
+      {
         "appid": "4576490",
         "name": "Casualties: Unknown",
         "url": "https://store.steampowered.com/app/4576490/Casualties_Unknown/",
@@ -2732,11 +2081,11 @@
         "reviews": "Overwhelmingly Positive"
       },
       {
-        "appid": "1282100",
-        "name": "REMNANT II®",
-        "url": "https://store.steampowered.com/app/1282100/REMNANT_II/",
-        "released": "Jul 25, 2023",
-        "price": "$4.99",
+        "appid": "739630",
+        "name": "Phasmophobia",
+        "url": "https://store.steampowered.com/app/739630/Phasmophobia/",
+        "released": "Sep 18, 2020",
+        "price": "$13.99",
         "reviews": "Very Positive"
       },
       {
@@ -2756,75 +2105,11 @@
         "reviews": "Very Positive"
       },
       {
-        "appid": "3280350",
-        "name": "DEATH STRANDING 2: ON THE BEACH",
-        "url": "https://store.steampowered.com/app/3280350/DEATH_STRANDING_2_ON_THE_BEACH/",
-        "released": "Mar 19, 2026",
-        "price": "$46.89",
-        "reviews": "Overwhelmingly Positive"
-      },
-      {
-        "appid": "3527290",
-        "name": "PEAK",
-        "url": "https://store.steampowered.com/app/3527290/PEAK/",
-        "released": "Jun 16, 2025",
-        "price": "$4.95",
-        "reviews": "Overwhelmingly Positive"
-      },
-      {
-        "appid": "1888930",
-        "name": "The Last of Us™ Part I",
-        "url": "https://store.steampowered.com/app/1888930/The_Last_of_Us_Part_I/",
-        "released": "Mar 28, 2023",
-        "price": "$29.99",
-        "reviews": "Very Positive"
-      },
-      {
-        "appid": "2531310",
-        "name": "The Last of Us™ Part II Remastered",
-        "url": "https://store.steampowered.com/app/2531310/The_Last_of_Us_Part_II_Remastered/",
-        "released": "Apr 3, 2025",
-        "price": "$33.49",
-        "reviews": "Very Positive"
-      },
-      {
         "appid": "3241660",
         "name": "R.E.P.O.",
         "url": "https://store.steampowered.com/app/3241660/REPO/",
         "released": "Feb 26, 2025",
         "price": "$6.49",
-        "reviews": "Overwhelmingly Positive"
-      },
-      {
-        "appid": "739630",
-        "name": "Phasmophobia",
-        "url": "https://store.steampowered.com/app/739630/Phasmophobia/",
-        "released": "Sep 18, 2020",
-        "price": "$13.99",
-        "reviews": "Very Positive"
-      },
-      {
-        "appid": "2638890",
-        "name": "Onimusha: Way of the Sword",
-        "url": "https://store.steampowered.com/app/2638890/Onimusha_Way_of_the_Sword/",
-        "released": "Sep 3, 2026",
-        "price": "$55.99",
-        "reviews": "Very Positive"
-      },
-      {
-        "appid": "2887580",
-        "name": "Active Matter",
-        "url": "https://store.steampowered.com/app/2887580/Active_Matter/",
-        "released": "Sep 15, 2026",
-        "price": "$20.99",
-        "reviews": "Mostly Positive"
-      },
-      {
-        "appid": "602960",
-        "name": "Barotrauma",
-        "url": "https://store.steampowered.com/app/602960/Barotrauma/",
-        "released": "Mar 13, 2023",
-        "price": "$17.49",
         "reviews": "Overwhelmingly Positive"
       },
       {
@@ -2836,19 +2121,51 @@
         "reviews": "Very Positive"
       },
       {
+        "appid": "3280350",
+        "name": "DEATH STRANDING 2: ON THE BEACH",
+        "url": "https://store.steampowered.com/app/3280350/DEATH_STRANDING_2_ON_THE_BEACH/",
+        "released": "Mar 19, 2026",
+        "price": "$46.89",
+        "reviews": "Overwhelmingly Positive"
+      },
+      {
+        "appid": "2638890",
+        "name": "Onimusha: Way of the Sword",
+        "url": "https://store.steampowered.com/app/2638890/Onimusha_Way_of_the_Sword/",
+        "released": "Sep 3, 2026",
+        "price": "$55.99",
+        "reviews": "Very Positive"
+      },
+      {
+        "appid": "2531310",
+        "name": "The Last of Us™ Part II Remastered",
+        "url": "https://store.steampowered.com/app/2531310/The_Last_of_Us_Part_II_Remastered/",
+        "released": "Apr 3, 2025",
+        "price": "$33.49",
+        "reviews": "Very Positive"
+      },
+      {
+        "appid": "602960",
+        "name": "Barotrauma",
+        "url": "https://store.steampowered.com/app/602960/Barotrauma/",
+        "released": "Mar 13, 2023",
+        "price": "$17.49",
+        "reviews": "Overwhelmingly Positive"
+      },
+      {
+        "appid": "2887580",
+        "name": "Active Matter",
+        "url": "https://store.steampowered.com/app/2887580/Active_Matter/",
+        "released": "Sep 15, 2026",
+        "price": "$20.99",
+        "reviews": "Mostly Positive"
+      },
+      {
         "appid": "3629430",
         "name": "DREADMOOR",
         "url": "https://store.steampowered.com/app/3629430/DREADMOOR/",
         "released": "Nov 9, 2026",
         "price": "$15.99",
-        "reviews": "Very Positive"
-      },
-      {
-        "appid": "1551980",
-        "name": "Clive Barker's Hellraiser: Revival",
-        "url": "https://store.steampowered.com/app/1551980/Clive_Barkers_Hellraiser_Revival/",
-        "released": "Oct 8, 2026",
-        "price": "$29.99",
         "reviews": "Very Positive"
       }
     ]
